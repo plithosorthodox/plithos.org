@@ -7631,7 +7631,15 @@ ROWS["ro-slobozia"] = (
     ])
     + compact_rows("ro-slobozia", SLOBOZIA_SOURCE, SLOBOZIA_ENTRIES)
 )
-EXPECTED["ro-slobozia"] = 8
+SLOBOZIA_VENUE_REVIEW = json.loads(Path(__file__).with_name(
+    "directory_romania_slobozia_venues.json").read_text(encoding="utf-8"))
+_slobozia_rows = {row["id"]: row for row in ROWS["ro-slobozia"]}
+if SLOBOZIA_VENUE_REVIEW["updates"].keys() - _slobozia_rows.keys():
+    raise ValueError("Slobozia review references unknown rows")
+for _row_id, _values in SLOBOZIA_VENUE_REVIEW["updates"].items():
+    _slobozia_rows[_row_id].update(_values)
+ROWS["ro-slobozia"].extend(SLOBOZIA_VENUE_REVIEW["rows"])
+EXPECTED["ro-slobozia"] = 358
 
 
 ROMAN_DEANERY_SOURCE = "https://eprb.ro/administratie/protopopiate"

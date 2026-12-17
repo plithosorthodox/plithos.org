@@ -5,10 +5,10 @@
   "policy": "Only current named bodies supported by competent first-party church sources are published. Count-only remainders, inaccessible rosters, construction projects, stale aggregate conflicts, inferred parentage, and unresolved physical-site duplicates remain here.",
   "name_language_note": "Exact official local source names are preserved where the competent Church does not publish a reliable English form. English rendering of those names is a separate editorial task and was not inferred during discovery.",
   "published_summary": {
-    "module_rows": 8023,
+    "module_rows": 8373,
     "directory_spine_parent_rows": 1,
-    "verified_body_rows": 8023,
-    "romanian_patriarchate_domestic_rows": 7969,
+    "verified_body_rows": 8373,
+    "romanian_patriarchate_domestic_rows": 8319,
     "ukrainian_vicariate_rows": 34,
     "serbian_eparchy_of_timisoara_rows": 20,
     "row_counts_by_parent": {
@@ -30,7 +30,7 @@
       "ro-cluj": 35,
       "ro-craiova": 31,
       "ro-buzau": 33,
-      "ro-slobozia": 8,
+      "ro-slobozia": 358,
       "ro-roman": 41,
       "ro-husi": 12,
       "ro-covasna": 19,
@@ -554,6 +554,98 @@
       "The four deanery pages identify public parish role contacts. Every applied parish number is a complete Romanian number printed immediately after a clergy role within one matching named parish card.",
       "The 2026-12-07 consecration confirms the distinct new Saint George Cathedral. The Vasile Alecsandri 27 address advertised in the schedule belongs to a separate activities center and is withheld from the cathedral.",
       "The old Dormition cathedral has an individual official contact page. Repeated generic roster URLs are inherited from the deanery."
+    ]
+  },
+  "current_slobozia_calarasi_roster": {
+    "checked": "2026-12-16",
+    "sources": [
+      "https://sf-esc.ro/harta",
+      "https://sf-esc.ro/contact"
+    ],
+    "method": "Diocesan map markers paired to the exact venue profiles. Exact profile localization fields identify addresses. Independently checked current public role contact sections and deanery offices are linked. Distinct sanctuaries with overlapping pins were accepted only where exact source pages identify separate sites.",
+    "counts": {
+      "source_markers": 356,
+      "additions": 350,
+      "existing_reviewed": 8,
+      "published_by_deanery": {
+        "ro-slobozia-deanery-slobozia": 73,
+        "ro-slobozia-deanery-urziceni": 59,
+        "ro-slobozia-deanery-calarasi": 59,
+        "ro-slobozia-deanery-lehliu": 61,
+        "ro-slobozia-deanery-oltenita": 57,
+        "ro-slobozia-deanery-fetesti": 41
+      },
+      "published_by_rank": {
+        "Parish": 318,
+        "Monastery": 4,
+        "Church": 15,
+        "Cathedral": 4,
+        "Chapel": 8,
+        "Convent": 1
+      },
+      "with_address": 348,
+      "with_seat": 338
+    },
+    "review_notes": [
+      "The Saint Matthew address on the parish home page is the worship site. The contact tab gives number 1 and separately points to the church; number 4 is explicitly the church in the local profile.",
+      "The Oltenița deanery contact tab mislabels its city. The licensed provider register confirms Oltenița at number 49, while the separate cathedral profile lists numbers 51-53.",
+      "The local Călărași diocese lists the Urziceni service at 79A. An older national listing of the service gives 89. Deanery email is retained.",
+      "Exact local profiles separate the churches in Măriuța and Matara, Cosâmbești and Popești, the two Modelu parishes, and the adjacent old and new Grecii de Jos churches. No duplicate is created for the two Slobozia sites present in the existing directory.",
+      "A Romanian locality address is preserved when the parish publishes no street address. Missing or conflicting exact locations are tracked for follow-up."
+    ],
+    "decisions": [
+      {
+        "marker": 38,
+        "name": "Parohia Cetatea Veche - Spanțov",
+        "url": "https://sf-esc.ro/cetatea-veche-spantov",
+        "point": [
+          "44.133674",
+          "26.763972"
+        ],
+        "decision": "The diocesan profile distinguishes an earlier chapel in Grădiștea and the parish's church under construction. The roster pin is shared with the Spanțov parish church. Hold this pin until the existing chapel entrance or completed church can be located."
+      },
+      {
+        "marker": 117,
+        "name": "Parohia Mircea cel Bătrân",
+        "url": "https://sf-esc.ro/mircea-cel-batran",
+        "decision": "No separate visitor address in the exact parish profile."
+      },
+      {
+        "marker": 135,
+        "name": "Parohia Lehliu Gară II",
+        "url": "https://sf-esc.ro/lehliu-gara-2",
+        "point": [
+          "44.434186",
+          "26.859915"
+        ],
+        "decision": "The larger Lehliu Gară II church remained unfinished in the published profile. The profile also mentions an underground church. Hold until there is enough evidence to identify the usable worship site and current access."
+      },
+      {
+        "marker": 196,
+        "name": "Parohia Colilia",
+        "url": "https://sf-esc.ro/colilia",
+        "decision": "No separate visitor address in the exact parish profile."
+      },
+      {
+        "marker": 287,
+        "name": "Parohia Radu Negru",
+        "url": "https://sf-esc.ro/radu-negru",
+        "point": [
+          "44.288269",
+          "27.354906"
+        ],
+        "decision": "The parish profile still differentiates an under-construction church and an earlier place of worship. Neither is safely identified by the map pin alone. The Radu Negru monastery remains a separate verified listing."
+      },
+      {
+        "marker": 305,
+        "name": "Parohia Andolina - Ciocănești",
+        "url": "https://sf-esc.ro/andolina-ciocanesti",
+        "point": [
+          "44.200961",
+          "27.036704"
+        ],
+        "decision": "Duplicate of marker 3. Identical coordinates, dedication, clergy and Strada Principală 378 address. Both maps links remain in the retained record's provenance."
+      }
     ]
   }
 }

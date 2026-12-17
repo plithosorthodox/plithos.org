@@ -7,8 +7,8 @@
   "method": "The Georgian Patriarchate's current hierarchy and national scale statement control the country audit. The Patriarchate reports 49 eparchies, including seven abroad, and more than 2,500 functioning churches and monasteries, but it does not publish a complete national body roster. The current official site of the Eparchy of Kutaisi and Gaenati does publish one exact 189-line roster. One exact duplicate and one line without a body type are held rather than guessed, leaving 187 publishable bodies. Search and map results remain discovery-only.",
   "published_summary": {
     "ge-kutaisi": 187,
-    "total": 597,
-    "contacts": 0,
+    "total": 734,
+    "contacts": 4,
     "ge-zugdidi": 50,
     "ge-poti": 13,
     "ge-nikortsminda": 6,
@@ -36,7 +36,8 @@
     "ge-bodbe": 6,
     "ge-khornabuji": 2,
     "ge-nekresi": 22,
-    "ge-alaverdi": 22
+    "ge-alaverdi": 34,
+    "ge-tianeti": 6
   },
   "candidates": [
     {
@@ -3326,6 +3327,110 @@
       {
         "name": "Savanardo Resurrection Church",
         "finding": "Current municipality would be Kvareli. 2020 Alaverdi journal names occasional services but canonical administration and actual building need corroboration."
+      }
+    ]
+  },
+  "ge_alaverdi_third": {
+    "scope": "Alaverdi Eparchy third packet, independent checks against Alaverdi Eparchy 2020 official published worship roster at pages 92-93",
+    "checked": "2026-12-16",
+    "ready": 12,
+    "direct_contacts": 0,
+    "roster": "https://shuamtamonastery.ge/uploads/publications/603894e58cbec.pdf#page=93",
+    "findings": [
+      {
+        "name": "Alaverdi ordinary worship",
+        "detail": "The official Church list identifies Ikalto Saint John, Kavti Saint George, Ruispiri Saint Nicholas, Zemo Khodasheni Annunciation, Napareuli and Artana Dormition, and Tsinandali Saint George among assigned clergy venues. Matching sources independently identify location or corroborate worship. The Kavti name is confirmed in the 2025 published diocesan clergy biography, against OCR in the official journal."
+      },
+      {
+        "name": "Periodically used venues",
+        "detail": "The current public locations and corroborating records are retained for Holy Trinity Zemo Alvani (clergy through 2026), Matani Saint Barbara, Gulgula Antipascha, Tskarostavi Saint George, and Khadori Iveron Icon, which the Church lists under periodic public services."
+      }
+    ],
+    "held": [
+      {
+        "name": "Saints Bidzina, Shalva and Elizbar in Akhmeta",
+        "detail": "Construction and exterior photographs confirmed by official journal but present recurring worship was not located. 2024 public festival reports only describe civic events.",
+        "source": "https://rustavi2.ge/ka/news/293399"
+      },
+      {
+        "name": "Tsinandali Theotokos",
+        "detail": "Two inconsistent dedications in the same official issue; distinct verified site still unresolved."
+      },
+      {
+        "name": "Kisiskhevi Dormition",
+        "detail": "There are other active and inactive named Marian buildings in the village and near Tsinandali, and this exact dedication lacks a precise site match."
+      },
+      {
+        "name": "Anchis khati Saint George and Vanta Ghvtaeba",
+        "detail": "Diocesan 2020 journal has possible OCR and variant dedications. Need matching site address and distinct physical identity."
+      },
+      {
+        "name": "Sanavardo Resurrection",
+        "detail": "Named occasional worship in first-party report but church coordinates and canonical relationship in Kvareli Municipality remain undetermined."
+      }
+    ]
+  },
+  "ge_tianeti_first": {
+    "scope": "Tianeti and Pshav-Khevsureti Eparchy, Tianeti and northwestern Dusheti municipalities",
+    "checked": "2026-12-16",
+    "canonical_authority": "https://patriarchate.ge/sinodi/member/28",
+    "ready": 5,
+    "public_direct_contacts": 0,
+    "findings": [
+      {
+        "name": "Tianeti Cathedral and Theotokos Convent",
+        "detail": "Local government reports the cathedral rector in 2024; same building/rank is verified by the Patriarchate's archival issue and the mapped building stands in the town centre. The monastery directory describes a different convent on the outskirts. The Saint Nino convent mentioned in a 2006 story was located in an ordinary house and should not be merged without better evidence."
+      },
+      {
+        "name": "Saint King Archil Monastery",
+        "detail": "Competent sources name this same house near Nadokra or Siontgori. Bishop Mikail was named as superior. July 2026 images corroborate the named visitable site."
+      },
+      {
+        "name": "Chargali Saint George",
+        "detail": "2026 priest entry identifies currently serving priest. A 2010 article that sought to reopen the church is historical as of that date only."
+      },
+      {
+        "name": "Zaridzeebi Saint George",
+        "detail": "Church publication states 5 January 2020 ordination at this named public church and an education-sector account identifies its rector and village."
+      }
+    ],
+    "held": [
+      {
+        "name": "Sharakevi Men's Monastery",
+        "detail": "November 2022 Georgian Patriarchate issue explicitly appoints a superior. Locality spans multiple settlements called Upper and Lower Sharakevi and a Dusheti river valley. No exact public venue or single supported location from the sources surveyed.",
+        "source": "https://mematiane.ge/subproduct-details.php?id=14622"
+      },
+      {
+        "name": "Lashari Hill shrine, Artani Administrative Unit",
+        "detail": "Two municipality accounts confirm recurring canonical open-air prayer led or authorized by the eparch. Current congregation or chapel building is not established. Keep as a named recurring event site in internal notes.",
+        "source": "https://www.tianeti.gov.ge/open_news.php?id=413"
+      },
+      {
+        "name": "Sazdeli, Akhalsopeli Archangel Michael, Jebota Archangel Michael, Sioni, Barisakho and Shatili",
+        "detail": "Older or historical worship sources, or consecration planned only for Jebota. No exact current matching body recovered."
+      }
+    ]
+  },
+  "ge_tianeti_second": {
+    "scope": "Tianeti and Pshav-Khevsureti Eparchy, Tvalivi and upper Dusheti follow-up",
+    "checked": "2026-12-16",
+    "ready": 1,
+    "findings": [
+      {
+        "name": "Three Hundred Aragvians in Tvalivi",
+        "detail": "The local ordinary Bishop Mikail consecrated this newly built church on September 24, 2025 and celebrated Divine Liturgy. The civil register and academy independently identify the village. This is distinct from the historic Saint George ruin or heritage church in the same village.",
+        "source": "https://www.ambioni.ge/tvalivis-300-aragvelis-eklesia"
+      }
+    ],
+    "held": [
+      {
+        "name": "Saint George Church in Naghvarevi",
+        "detail": "Same 2025 bishop then performed a prayer service here. This village is under another civil subregion, the Kvesheti district in Mtiuleti; this single bishop visit does not confirm its own public ecclesiastical parent. A modern intact Church and exact site are independently documented.",
+        "sources": [
+          "https://www.ambioni.ge/tvalivis-300-aragvelis-eklesia",
+          "https://mapcarta.com/W1337496671",
+          "https://www.nplg.gov.ge/wikidict/index.php/ქვეშეთი"
+        ]
       }
     ]
   }

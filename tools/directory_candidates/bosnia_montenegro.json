@@ -7,17 +7,17 @@
   "checked": "2026-11-15",
   "method": "Current official Church, diocesan, deanery, parish, monastery, and foreign-community rosters establish published rows. Search engines and maps were used only to discover possible sources. Unnamed, unenumerated, historical, destroyed, noncanonical, conflicting, and insufficiently sourced bodies remain here. Overlapping canonical Serbian diocesan claims are preserved neutrally.",
   "published_summary": {
-    "sr-banja-luka": 8,
-    "sr-bihac-petrovac": 164,
-    "sr-budimlja-niksic": 77,
-    "sr-dabar-bosna": 8,
-    "sr-milesevo": 19,
-    "sr-montenegro-littoral": 189,
-    "sr-zahumlje-herzegovina": 30,
-    "sr-zvornik-tuzla": 611,
-    "BA": 816,
-    "ME": 290,
-    "total": 1106
+    "sr-banja-luka": 341,
+    "sr-bihac-petrovac": 207,
+    "sr-budimlja-niksic": 111,
+    "sr-dabar-bosna": 153,
+    "sr-milesevo": 26,
+    "sr-montenegro-littoral": 202,
+    "sr-zahumlje-herzegovina": 217,
+    "sr-zvornik-tuzla": 627,
+    "BA": 1538,
+    "ME": 346,
+    "total": 1884
   },
   "candidates": [
     {
@@ -8054,6 +8054,143 @@
           "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13888.html",
           "https://eparhija-zahumskohercegovacka.org/parohije/arhijerejsko-namjesnistvo-mostarsko-nevesinjsko/"
         ]
+      }
+    ]
+  },
+  "ba_zahumlje_dabar_berkovici": {
+    "checked": "2026-12-16",
+    "counts": {
+      "new_venues": 4,
+      "updates": 2
+    },
+    "notes": [
+      "The official Dabar parish archive specifically lists the Pentecost church above Hatelji. Do not merge it with Saint George at Gorica in Trebinje, which is in a different parish and municipality.",
+      "The Hrgud church serves under the current Dabar parish priest, whom the 2025 diocesan report names. The diocese reports its full consecration in 2024.",
+      "Straževica has a standing summer chapel built in 2003 beside the historic sanctuary. Recent service was celebrated in July 2026. The exact summit is in the upper Trusina area, but administrative boundary assignment between Berkovići and Nevesinje is not included without better evidence.",
+      "The town chapel is distinct from the Saint Prince Lazar church where the bishop first served liturgy. The Diocese identifies the new chapel and current Dabar clergy and the press confirms the public consecration in October 2026.",
+      "The 2026 diocesan and press report identifies the existing Saint Basil church as the restored church in Donja Trusina. Its existing ID is retained while the settlement is disambiguated from Gornja Trusina.",
+      "Potkom and Milavići remain known ruins or archaeological worship sites. The former has historical recurring liturgy and the latter one verified 2025 service. They are not listed as standing buildings. Kuti Holy Trinity leads are not merged with the distinct lively parish in Kuti/Zelenika near Herceg Novi."
+    ],
+    "sources": [
+      {
+        "id": "ba-sr-zah-church-hatelji-gorica-pentecost",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/praznik-pedesetnica-na-gorici/",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13888.html",
+          "https://srbiubih.com/12-2/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-hrgud-holy-prophet-elijah",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/ilindan-na-na-hrgudu/",
+          "https://eparhija-zahumskohercegovacka.org/veliko-osvecenje-hrama-na-hrgudu/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-strazevica-serbian-orthodox-summer-chapel",
+        "sources": [
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@page_id=13888.html",
+          "https://arhiva2011-2021.eparhija-zahumskohercegovacka.org/index.html@p=75180.html",
+          "https://www.radionevesinje.com/index.php/vijesti/region/item/12773-sveta-liturgija-na-strazevici"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-berkovici-town-serbian-orthodox-chapel",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.org/vladika-dimitrije-sluzio-u-berkovicima/",
+          "https://bilecaonline.com/2026/10/13/osvestana-gradska-kapela-u-berkovicima/"
+        ]
+      }
+    ]
+  },
+  "ba_zahumlje_ljubinje_rural": {
+    "country": "BA",
+    "checked": "2026-12-16",
+    "scope": "Standing churches in Ljubinje municipality; separate from the recurring outdoor packet.",
+    "finding": [
+      "The diocesan parish roster lists separate Nativity of Christ and Nativity of the Theotokos churches in Ljubinje. The municipality separately lists the 2004 new church and both standing churches in town.",
+      "The traditional Rđusi, Hrđusi and Počrnje designations identify one Ascension church. The municipality's plan names a separate Ascension church and cemetery at Donja Žabica. The government environmental annex also lists Rđusi and Žabica separately.",
+      "The public serving priest and deacon contacts are sourced from the current Trebinje-Dubrovnik deanery roster and used only for affiliated church venues. No unverified street addresses or church websites were inserted."
+    ],
+    "additional_sources": [
+      "https://eparhija-zahumskohercegovacka.com/?p=22493",
+      "https://opstinaljubinje.org/wp-content/uploads/2025/02/Tekstualni_dio_PPO_Ljubinje_prijedlog_skupstina.pdf#page=117",
+      "https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mgr/Documents/%D0%94%D0%9E%D0%9A%D0%90%D0%97%D0%98%20%D0%A3%D0%97%20%D0%97%D0%90%D0%A5%D0%A2%D0%88%D0%95%D0%92%20%D0%97%D0%90%20%D0%98%D0%97%D0%94%D0%90%D0%92%D0%90%D0%8A%D0%95%20%D0%95%D0%94%20%D0%B4%D0%B0%D0%BB%D0%B5%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4_550459625.pdf#page=83",
+      "https://eparhija-zahumskohercegovacka.org/slava-stare-crkve-u-ljubinju/"
+    ],
+    "rows": [
+      {
+        "id": "ba-sr-zah-church-ljubinje-nativity-of-christ",
+        "seat": "Ljubinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.com/?p=24189",
+          "https://arhiva.eparhija-zahumskohercegovacka.com/?q=node%2F513",
+          "https://opstinaljubinje.org/turizam/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-gradac-ljubinje-elijah",
+        "seat": "Gradac, Ljubinje",
+        "sources": [
+          "https://opstinaljubinje.org/turizam/",
+          "https://opstinaljubinje.org/wp-content/uploads/2025/02/Tekstualni_dio_PPO_Ljubinje_prijedlog_skupstina.pdf#page=135",
+          "https://arhiva.eparhija-zahumskohercegovacka.com/?q=node%2F513"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-krajpolje-transfiguration",
+        "seat": "Krajpolje, Ljubinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.com/?p=18938",
+          "https://arhiva.eparhija-zahumskohercegovacka.com/?q=node%2F513",
+          "https://opstinaljubinje.org/turizam/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-misljen-basil-of-ostrog",
+        "seat": "Mišljen, Ljubinje",
+        "sources": [
+          "https://trebinjelive.info/2024/05/13/sluzena-liturgija-u-crkvi-u-misljenu-u-kojoj-je-sluzio-i-sveti-vasilije?lang=cir",
+          "https://arhiva.eparhija-zahumskohercegovacka.com/?q=node%2F513",
+          "https://opstinaljubinje.org/turizam/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-vlahovici-lazar",
+        "seat": "Vlahovići, Ljubinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.com/?p=8516",
+          "https://opstinaljubinje.org/wp-content/uploads/2025/02/Tekstualni_dio_PPO_Ljubinje_prijedlog_skupstina.pdf#page=135",
+          "https://opstinaljubinje.org/turizam/"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-donja-zabica-ascension",
+        "seat": "Donja Žabica, Ljubinje",
+        "sources": [
+          "https://arhiva.eparhija-zahumskohercegovacka.com/?q=node%2F513",
+          "https://opstinaljubinje.org/wp-content/uploads/2025/02/Tekstualni_dio_PPO_Ljubinje_prijedlog_skupstina.pdf#page=135",
+          "https://opstinaljubinje.org/wp-content/uploads/2025/02/Tekstualni_dio_PPO_Ljubinje_prijedlog_skupstina.pdf#page=137"
+        ]
+      },
+      {
+        "id": "ba-sr-zah-church-rdusi-pocrnje-ascension",
+        "seat": "Rđusi, Počrnje, Ljubinje",
+        "sources": [
+          "https://eparhija-zahumskohercegovacka.com/?p=9153",
+          "https://opstinaljubinje.org/turizam/",
+          "https://opstinaljubinje.org/wp-content/uploads/2025/02/Tekstualni_dio_PPO_Ljubinje_prijedlog_skupstina.pdf#page=138"
+        ]
+      }
+    ],
+    "updates": [
+      "ba-sr-zah-ljubinje-nativity-of-theotokos"
+    ],
+    "held": [
+      {
+        "site": "Kapavica memorial",
+        "reason": "Prepare a separate recurring outdoor worship packet with the named Guvno site, Diocese evidence in 2021 and 2025 and national patriarchate source."
       }
     ]
   }
