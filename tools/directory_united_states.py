@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIRECTORY_INDEX = ROOT / "data" / "directory.v1.json"
 CANDIDATE_LEDGER = ROOT / "tools" / "directory_candidates" / "united_states.json"
 CHECKED = "2026-11-28"
+GOARCH_CONTACT_REVIEW_DATE = "2026-12-16"
 
 GOA_ROSTER = "https://www.pittsburgh.goarch.org/communities"
 ACROD_ROSTER = (
@@ -417,6 +418,22 @@ ENGLISH_SEATS = {
 }
 
 
+
+GOARCH_PARISH_REVIEW = {'us-wv-goa-clarksburg-saint-spyridon': {'sources': ['https://www.pittsburgh.goarch.org/communities',
+                                                     'https://www.stspyridon.wv.goarch.org/contact-us/'],
+                                         'contact_sources': ['https://www.stspyridon.wv.goarch.org/contact-us/',
+                                                             'https://www.pittsburgh.goarch.org/communities'],
+                                         'contact_checked': '2026-12-16',
+                                         'address': ['1010 Factory Street, Clarksburg, WV 26301']},
+ 'us-wv-goa-weirton-all-saints': {'sources': ['https://www.pittsburgh.goarch.org/communities',
+                                              'https://www.allstswwv.org/parish-leadership/'],
+                                  'contact_sources': ['https://www.allstswwv.org/parish-leadership/',
+                                                      'https://www.pittsburgh.goarch.org/communities'],
+                                  'contact_checked': '2026-12-16',
+                                  'emails': ['office@allstswwv.org']}}
+for _row in ROWS_BY_PARENT['ep-pittsburgh']:
+    _row.update(GOARCH_PARISH_REVIEW.get(_row["id"], {}))
+
 EXPECTED_COUNTS = {
     "acrod": 2,
     "ep-pittsburgh": 6,
@@ -450,7 +467,7 @@ def clean(row):
             raise ValueError("%s lacks bounded contact sources" % out.get("id"))
         if not all(url.startswith("https://") for url in contact_sources):
             raise ValueError("%s carries a non-HTTPS contact source" % out.get("id"))
-        if out.get("contact_checked") != CHECKED:
+        if out.get("contact_checked") not in {CHECKED, GOARCH_CONTACT_REVIEW_DATE}:
             raise ValueError("%s has an undated contact" % out.get("id"))
     elif out.get("contact_sources") or out.get("contact_checked"):
         raise ValueError("%s has contact metadata without a contact" % out.get("id"))

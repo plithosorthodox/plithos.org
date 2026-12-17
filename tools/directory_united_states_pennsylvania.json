@@ -5308,7 +5308,8 @@
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.st-luke.org"
+          "https://nj.goarch.org/parish",
+          "https://www.st-luke.org/"
         ],
         "checked": "2026-11-28",
         "site": "https://www.st-luke.org",
@@ -5316,11 +5317,14 @@
           "(610) 353-1592"
         ],
         "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.st-luke.org"
+          "https://www.st-luke.org/",
+          "https://nj.goarch.org/parish"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Broomall"
+        "contact_checked": "2026-12-16",
+        "seat": "Broomall",
+        "emails": [
+          "StLukeOffice@gmail.com"
+        ]
       },
       {
         "id": "us-pa-goa-elkins-park-annunciation",
@@ -5336,7 +5340,8 @@
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.anngoc.org"
+          "https://nj.goarch.org/parish",
+          "https://www.anngoc.org/about/contact"
         ],
         "checked": "2026-11-28",
         "site": "https://www.anngoc.org",
@@ -5344,11 +5349,14 @@
           "(215) 635-0316"
         ],
         "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.anngoc.org"
+          "https://www.anngoc.org/about/contact",
+          "https://nj.goarch.org/parish"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Elkins Park"
+        "contact_checked": "2026-12-16",
+        "seat": "Elkins Park",
+        "emails": [
+          "office@anngoc.org"
+        ]
       },
       {
         "id": "us-pa-goa-media-st-george",
@@ -5364,7 +5372,8 @@
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.stgeorgemedia.org"
+          "https://nj.goarch.org/parish",
+          "https://www.stgeorgemedia.org/"
         ],
         "checked": "2026-11-28",
         "site": "https://www.stgeorgemedia.org",
@@ -5372,11 +5381,14 @@
           "(610) 459-0366"
         ],
         "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.stgeorgemedia.org"
+          "https://www.stgeorgemedia.org/",
+          "https://nj.goarch.org/parish"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Media"
+        "contact_checked": "2026-12-16",
+        "seat": "Media",
+        "emails": [
+          "office@stgeorgemedia.org"
+        ]
       },
       {
         "id": "us-pa-goa-upper-darby-st-demetrios",
@@ -5392,7 +5404,7 @@
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.saintdemetrios.org"
+          "https://nj.goarch.org/parish"
         ],
         "checked": "2026-11-28",
         "site": "https://www.saintdemetrios.org",
@@ -5400,11 +5412,13 @@
           "(610) 352-7212"
         ],
         "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.saintdemetrios.org"
+          "https://nj.goarch.org/parish"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Upper Darby"
+        "contact_checked": "2026-12-16",
+        "seat": "Upper Darby",
+        "emails": [
+          "st.demetrios@verizon.net"
+        ]
       },
       {
         "id": "us-pa-goa-philadelphia-st-george",
@@ -5420,7 +5434,8 @@
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.saintgeorgecathedral.org"
+          "https://nj.goarch.org/parish",
+          "https://www.saintgeorgecathedral.org/contact"
         ],
         "checked": "2026-11-28",
         "site": "https://www.saintgeorgecathedral.org",
@@ -5428,11 +5443,14 @@
           "(215) 627-4389"
         ],
         "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.saintgeorgecathedral.org"
+          "https://www.saintgeorgecathedral.org/contact",
+          "https://nj.goarch.org/parish"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Philadelphia"
+        "contact_checked": "2026-12-16",
+        "seat": "Philadelphia",
+        "emails": [
+          "office@saintgeorgecathedral.org"
+        ]
       },
       {
         "id": "us-pa-goa-philadelphia-evangelismos",
@@ -5448,7 +5466,7 @@
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://evangelismosbustleton.pa.goarch.org"
+          "https://nj.goarch.org/parish"
         ],
         "checked": "2026-11-28",
         "site": "https://evangelismosbustleton.pa.goarch.org",
@@ -5456,11 +5474,13 @@
           "(215) 743-7982"
         ],
         "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://evangelismosbustleton.pa.goarch.org"
+          "https://nj.goarch.org/parish"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Philadelphia"
+        "contact_checked": "2026-12-16",
+        "seat": "Philadelphia",
+        "emails": [
+          "evangelismosphi@gmail.com"
+        ]
       },
       {
         "id": "us-pa-goa-jeffersonville-st-sophia-ss-faith-hope-agape",
@@ -5476,7 +5496,8 @@
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.saintsophiachurch.org"
+          "https://nj.goarch.org/parish",
+          "https://www.saintsophiachurch.org/contact"
         ],
         "checked": "2026-11-28",
         "site": "https://www.saintsophiachurch.org",
@@ -5484,11 +5505,14 @@
           "(610) 650-8960"
         ],
         "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=44",
-          "https://www.saintsophiachurch.org"
+          "https://www.saintsophiachurch.org/contact",
+          "https://nj.goarch.org/parish"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Jeffersonville"
+        "contact_checked": "2026-12-16",
+        "seat": "Jeffersonville",
+        "emails": [
+          "office@saintsophiachurch.org"
+        ]
       }
     ],
     "acrod": [

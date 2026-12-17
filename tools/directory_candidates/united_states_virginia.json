@@ -238,5 +238,32 @@
       "scope": "Public contacts",
       "result": "Public roster and body contacts are retained, including clergy-linked telephone numbers and email addresses. Current personnel names are not stored."
     }
-  ]
+  ],
+  "current_greek_orthodox_parish_review": {
+    "source": "https://nj.goarch.org/parish",
+    "official_listed": 14,
+    "published_matches": 14,
+    "notes": [
+      "The parish's current service calendar confirms Holy Apostles relocated to Chantilly. The Dulles ID remains stable.",
+      "Parish contact pages confirm Williamsburg's visitor address and Danville's current office phone where older directory listings differ.",
+      "The Norfolk Cathedral's internal Saint Theodore chapel has an older parish bulletin reference; separately listed current services remain to be established."
+    ],
+    "checked": "2026-12-16",
+    "updated": [
+      "us-va-goa-dulles-holy-apostles",
+      "us-va-goa-falls-church-saint-katherine",
+      "us-va-goa-fredericksburg-nativity",
+      "us-va-goa-winchester-dormition",
+      "us-va-goa-charlottesville-transfiguration",
+      "us-va-goa-williamsburg-saint-demetrios",
+      "us-va-goa-richmond-constantine-helen",
+      "us-va-goa-virginia-beach-saint-nicholas",
+      "us-va-goa-norfolk-annunciation",
+      "us-va-goa-newport-news-constantine-helen",
+      "us-va-goa-hopewell-saint-elpis",
+      "us-va-goa-roanoke-holy-trinity",
+      "us-va-goa-lynchburg-saint-george",
+      "us-va-goa-danville-saint-peter"
+    ]
+  }
 }

@@ -443,5 +443,23 @@
       "reason": "HTTP 400 during live verification; official ACROD sources retained on the row.",
       "official_source": "https://www.acrod.org/directories/parishview?parish=0048"
     }
-  ]
+  ],
+  "current_greek_orthodox_parish_review": {
+    "source": "https://nj.goarch.org/parish",
+    "official_listed": 7,
+    "published_matches": 7,
+    "notes": [
+      "Every New Jersey Metropolis parish in southeastern Pennsylvania is matched. Pittsburgh Metropolis coverage is a separate roster. The canonical Metropolis list supplies the Upper Darby and Bustleton contacts."
+    ],
+    "checked": "2026-12-16",
+    "updated": [
+      "us-pa-goa-broomall-st-luke",
+      "us-pa-goa-elkins-park-annunciation",
+      "us-pa-goa-media-st-george",
+      "us-pa-goa-upper-darby-st-demetrios",
+      "us-pa-goa-philadelphia-st-george",
+      "us-pa-goa-philadelphia-evangelismos",
+      "us-pa-goa-jeffersonville-st-sophia-ss-faith-hope-agape"
+    ]
+  }
 }

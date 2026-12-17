@@ -25,16 +25,17 @@ CANDIDATE_LEDGER = (
     "united_states_district_of_columbia.json"
 )
 CHECKED = "2026-11-28"
-EXPECTED_TOTAL = 6
+GOARCH_REVIEW_DATE = "2026-12-16"
+EXPECTED_TOTAL = 7
 EXPECTED_COUNTS = {
     "oca-bulgarian": 1,
     "oca-washington": 1,
-    "goarch": 1,
+    "goarch": 2,
     "antiochian-na": 1,
     "ru-eastern-america-rocor": 1,
     "ge-north-america": 1,
 }
-EXPECTED_RANK_COUNTS = {"Church": 3, "Cathedral": 3}
+EXPECTED_RANK_COUNTS = {"Church": 3, "Cathedral": 3, "Chapel": 1}
 FORBIDDEN_PUNCTUATION = "\u2013\u2014\u2018\u2019\u201c\u201d"
 
 
@@ -151,9 +152,6 @@ ROWS = [
 ]
 
 
-ENGLISH_NAMES = {row["id"]: row["name"] for row in ROWS}
-ENGLISH_SEATS = {"Washington": "Washington"}
-
 
 LIVE_EXPECTATIONS = {
     ASSEMBLY_ROSTER: ["Number of returned parishes: 4/4",
@@ -190,6 +188,37 @@ def identity_key(row):
     return normalized(row.get("name")), normalized(address)
 
 
+GOARCH_PARISH_REVIEW = {'us-dc-goa-saint-sophia-cathedral': {'phones': ['202-333-4730'],
+                                      'contact_sources': ['https://www.saintsophiadc.org/contact/',
+                                                          'https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=10'],
+                                      'contact_checked': '2026-12-16'}}
+for _row in ROWS:
+    _row.update(GOARCH_PARISH_REVIEW.get(_row["id"], {}))
+ROWS.extend([{'id': 'us-dc-goa-saint-sophia-cathedral-chapel',
+  'parent': 'us-dc-goa-saint-sophia-cathedral',
+  'kind': 'parish',
+  'rank': 'Chapel',
+  'name': 'Chapel at Saint Sophia Greek Orthodox Cathedral',
+  'seat': 'Washington',
+  'country': 'US',
+  'address': ['2815 36th Street NW, Washington, DC 20007'],
+  'sources': ['https://fliphtml5.com/wltcc/bulletin_2026-08-30/',
+              'https://fliphtml5.com/wltcc/mzrh/Herald_June_2025/',
+              'https://www.saintsophiadc.org/contact/'],
+  'checked': '2026-12-16',
+  'phones': ['202-333-4730'],
+  'emails': ['office@saintsophiadc.com'],
+  'contact_sources': ['https://www.saintsophiadc.org/contact/',
+                      'https://fliphtml5.com/wltcc/bulletin_2026-08-30/'],
+  'contact_checked': '2026-12-16',
+  'local': 'Chapel at Saint Sophia Greek Orthodox Cathedral',
+  'dedication': 'Saint Sophia Cathedral Chapel'}])
+
+
+ENGLISH_NAMES = {row["id"]: row["name"] for row in ROWS}
+ENGLISH_SEATS = {"Washington": "Washington"}
+
+
 def clean(source):
     row = {key: value for key, value in source.items()
            if value not in (None, "", [])}
@@ -215,7 +244,7 @@ def clean(source):
     if emails or phones:
         if not row.get("contact_sources") or len(row["contact_sources"]) > 3:
             raise ValueError("%s lacks bounded contact sources" % row.get("id"))
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
             raise ValueError("%s has an undated contact" % row.get("id"))
     if any(field in row for field in
            ("clergy", "bishop", "rector", "pastor")):
@@ -271,7 +300,7 @@ def check_ledger():
     if not required.issubset(audited):
         raise ValueError("District of Columbia jurisdiction audit incomplete")
     current_counts = {
-        entry.get("parent"): entry.get("current_count") for entry in audits
+        entry.get("parent"): entry.get("published_count", entry.get("current_count")) for entry in audits
     }
     for parent, expected_count in EXPECTED_COUNTS.items():
         if current_counts.get(parent) != expected_count:
@@ -301,6 +330,7 @@ def build():
     all_ids = set()
     all_keys = set()
     ranks = Counter()
+    branch_ids = {parent: parent for parent in EXPECTED_COUNTS}
     for source in ROWS:
         row = clean(source)
         row_id = row.get("id")
@@ -319,11 +349,14 @@ def build():
         all_ids.add(row_id)
         all_keys.add(key)
         ranks[row["rank"]] += 1
-        parent = row["parent"]
+        parent = branch_ids.get(row["parent"])
+        if not parent:
+            raise ValueError("%s is grouped under the wrong parent" % row_id)
+        branch_ids[row_id] = parent
         contributions.setdefault(parent, {
             "v": 1, "parent": parent, "country": "US", "rows": [],
         })["rows"].append(row)
-    counts = Counter(row["parent"] for row in ROWS)
+    counts = {parent: len(payload["rows"]) for parent, payload in contributions.items()}
     if len(ROWS) != EXPECTED_TOTAL or dict(counts) != EXPECTED_COUNTS:
         raise ValueError("District of Columbia parent counts do not match")
     if dict(ranks) != EXPECTED_RANK_COUNTS:

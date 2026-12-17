@@ -1190,6 +1190,38 @@
           "https://www.saintparaskevi.org/"
         ],
         "contact_checked": "2026-11-28"
+      },
+      {
+        "id": "us-tx-goarch-stephenville-stephen",
+        "parent": "ep-denver",
+        "kind": "parish",
+        "rank": "Mission",
+        "name": "Saint Stephen Greek Orthodox Mission",
+        "local": "Saint Stephen Greek Orthodox Mission",
+        "country": "US",
+        "dedication": "Saint Stephen the Protomartyr",
+        "seat": "Stephenville",
+        "address": [
+          "Chapel on the Bosque, 525 E Washington St, Stephenville, TX 76401"
+        ],
+        "site": "https://ststephen.tx.goarch.org/",
+        "phones": [
+          "325-642-1340"
+        ],
+        "emails": [
+          "orthodoxmissionstephenville@outlook.com"
+        ],
+        "sources": [
+          "https://www.denver.goarch.org/about/parishes",
+          "https://ststephen.tx.goarch.org/schedule-2026",
+          "https://ststephen.tx.goarch.org/contact/"
+        ],
+        "contact_sources": [
+          "https://ststephen.tx.goarch.org/contact/",
+          "https://ststephen.tx.goarch.org/about/clergy-staff"
+        ],
+        "checked": "2026-12-16",
+        "contact_checked": "2026-12-16"
       }
     ],
     "antiochian-na": [

@@ -221,5 +221,11 @@
         "https://uocofusa.org/directories_parishes"
       ]
     }
-  ]
+  ],
+  "current_greek_orthodox_review": {
+    "checked": "2026-12-16",
+    "matched_roster_cathedrals": 1,
+    "source": "https://nj.goarch.org/parish",
+    "updated": "us-de-goa-wilmington-holy-trinity"
+  }
 }

@@ -25,31 +25,33 @@ CANDIDATE_LEDGER = (
     "united_states_mountain_west.json"
 )
 CHECKED = "2026-11-28"
-EXPECTED_TOTAL = 51
+GOARCH_REVIEW_DATE = "2026-12-16"
+EXPECTED_TOTAL = 53
 EXPECTED_COUNTS = {
     "oca-west": 12,
     "oca-romanian": 3,
-    "ep-denver": 18,
+    "ep-denver": 19,
+    "uoc-usa": 1,
     "antiochian-na": 12,
     "ru-western-america-rocor": 3,
     "serbian-western": 2,
     "ep-palestinian-jordanian-vicariate": 1,
 }
-EXPECTED_STATE_COUNTS = {"CO": 34, "UT": 11, "WY": 6}
+EXPECTED_STATE_COUNTS = {"CO": 36, "UT": 11, "WY": 6}
 EXPECTED_RANK_COUNTS = {
     "Church": 33,
-    "Mission": 9,
+    "Mission": 10,
     "Cathedral": 3,
     "Monastery": 2,
     "Parish": 2,
-    "Chapel": 1,
+    "Chapel": 2,
     "Community": 1,
 }
 EXPECTED_CONTACT_COUNTS = {
-    "with_body_site": 43,
-    "with_email": 42,
-    "with_phone": 50,
-    "with_any_contact": 50,
+    "with_body_site": 44,
+    "with_email": 44,
+    "with_phone": 51,
+    "with_any_contact": 51,
 }
 EXPECTED_NEW_PARENTS = {"ep-palestinian-jordanian-vicariate"}
 FORBIDDEN_PUNCTUATION = "\u2013\u2014\u2018\u2019\u201c\u201d"
@@ -84,7 +86,7 @@ def identity_key(row):
     """Return a duplicate key from name and address."""
     return (
         normalized(row.get("name")),
-        normalized(" ".join(row.get("address") or [])),
+        normalized(re.sub(r"\s+\d{5}(?:-\d{4})?$", "", " ".join(row.get("address") or []))),
     )
 
 
@@ -109,7 +111,7 @@ def clean(source):
     row_id = row.get("id") or "unnamed row"
     row["sources"] = validate_sources(row, row_id)
     row["cite"] = list(row["sources"])
-    if row.get("checked") != CHECKED:
+    if row.get("checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
         raise ValueError("%s has a stale source check" % row_id)
     site = row.get("site")
     if site and not site.startswith("https://"):
@@ -131,7 +133,7 @@ def clean(source):
                 isinstance(url, str) and url.startswith("https://")
                 for url in contact_sources):
             raise ValueError("%s lacks bounded HTTPS contact sources" % row_id)
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
             raise ValueError("%s has an undated contact" % row_id)
     elif row.get("contact_sources") or row.get("contact_checked"):
         raise ValueError("%s has contact metadata without a contact" % row_id)
@@ -221,11 +223,11 @@ def check_ledger():
         "acrod", "serbian-eastern", "serbian-midwestern",
         "ru-eastern-america-rocor", "ru-mid-america-rocor",
         "mp-parishes-usa", "romanian-americas", "bulgarian-usa",
-        "mk-america-canada", "ge-north-america", "uoc-usa",
+        "mk-america-canada", "ge-north-america",
         "ukraine-ocu", "albanian-americas", "ep-slavic-vicariate",
         "ep-mon-st-irene",
     }
-    if len(required_zero) != 15 or any(
+    if len(required_zero) != 14 or any(
             current.get(parent) != 0 or published.get(parent) != 0
             for parent in required_zero):
         raise ValueError("Mountain West zero-result audit is incomplete")
@@ -440,7 +442,7 @@ def main():
                 result["with_phone"],
             )
         )
-        print("State totals: Colorado 34, Utah 11, Wyoming 6")
+        print("State totals: " + ", ".join(f"{state} {count}" for state, count in EXPECTED_STATE_COUNTS.items()))
         print("Held current-status leads: 5; scope exclusions: 3")
         print("Palestinian-Jordanian Vicariate parent definition verified")
     return 0

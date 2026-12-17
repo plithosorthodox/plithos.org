@@ -13,7 +13,9 @@
         "name": "Holy Archangels Mission",
         "local": "Holy Archangels Mission",
         "dedication": "Holy Archangels",
-        "address": ["11126 Tuckahoe Rd, Denton, MD 21629-1727"],
+        "address": [
+          "11126 Tuckahoe Rd, Denton, MD 21629-1727"
+        ],
         "country": "US",
         "sources": [
           "https://www.oca.org/parishes/state/MD",
@@ -21,8 +23,12 @@
         ],
         "checked": "2026-11-28",
         "site": "https://orthodoxchesapeake.org/",
-        "phones": ["262-844-2369"],
-        "contact_sources": ["https://www.oca.org/parishes/oca-wa-annham"],
+        "phones": [
+          "262-844-2369"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-wa-annham"
+        ],
         "contact_checked": "2026-11-28",
         "services": [
           "6:00 PM Great Vespers / Vigil. | Saturday Evening",
@@ -40,7 +46,9 @@
         "name": "St. Andrew Church",
         "local": "St. Andrew Church",
         "dedication": "St. Andrew",
-        "address": ["2028 E Lombard St, Baltimore, MD 21231-1923"],
+        "address": [
+          "2028 E Lombard St, Baltimore, MD 21231-1923"
+        ],
         "country": "US",
         "sources": [
           "https://www.oca.org/parishes/state/MD",
@@ -53,8 +61,13 @@
           "tboback@aol.com",
           "tandreychek@erols.com"
         ],
-        "phones": ["410-276-3422", "410-679-1788"],
-        "contact_sources": ["https://www.oca.org/parishes/oca-wa-balsac"],
+        "phones": [
+          "410-276-3422",
+          "410-679-1788"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-wa-balsac"
+        ],
         "contact_checked": "2026-11-28",
         "services": [
           "5:00 PM Great Vespers. | Saturday Evening",
@@ -75,7 +88,9 @@
         "name": "St. Mark Church",
         "local": "St. Mark Church",
         "dedication": "St. Mark",
-        "address": ["7124 River Rd, Bethesda, MD 20817"],
+        "address": [
+          "7124 River Rd, Bethesda, MD 20817"
+        ],
         "country": "US",
         "sources": [
           "https://www.oca.org/parishes/state/MD",
@@ -83,7 +98,10 @@
         ],
         "checked": "2026-11-28",
         "site": "https://stmarkoca.org/",
-        "emails": ["admin@stmarkoca.org", "gsafchuk@hotmail.com"],
+        "emails": [
+          "admin@stmarkoca.org",
+          "gsafchuk@hotmail.com"
+        ],
         "phones": [
           "301-229-6300",
           "301-229-9720",
@@ -92,7 +110,9 @@
           "301-984-8086",
           "301-496-1308"
         ],
-        "contact_sources": ["https://www.oca.org/parishes/oca-wa-bthsmc"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-wa-bthsmc"
+        ],
         "contact_checked": "2026-11-28",
         "services": [
           "5:30 PM Vespers. | Saturday Evening",
@@ -112,7 +132,9 @@
         "name": "St. Matthew Church",
         "local": "St. Matthew Church",
         "dedication": "St. Matthew",
-        "address": ["7271 Eden Brook Dr, Columbia, MD 21046"],
+        "address": [
+          "7271 Eden Brook Dr, Columbia, MD 21046"
+        ],
         "country": "US",
         "sources": [
           "https://www.oca.org/parishes/state/MD",
@@ -126,8 +148,12 @@
           "choirdirector@stmatthewoca.org",
           "sundayschool@stmatthewoca.org"
         ],
-        "phones": ["240-755-0324"],
-        "contact_sources": ["https://www.oca.org/parishes/oca-wa-colsmm"],
+        "phones": [
+          "240-755-0324"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-wa-colsmm"
+        ],
         "contact_checked": "2026-11-28",
         "services": [
           "5:00 PM Great Vespers. | Saturday Evening",
@@ -144,7 +170,9 @@
         "name": "Christ the Savior Church",
         "local": "Christ the Savior Church",
         "dedication": "Christ the Savior",
-        "address": ["10315 Carey Road, Berlin, MD 21811"],
+        "address": [
+          "10315 Carey Road, Berlin, MD 21811"
+        ],
         "country": "US",
         "sources": [
           "https://www.oca.org/parishes/state/MD",
@@ -152,9 +180,15 @@
         ],
         "checked": "2026-11-28",
         "site": "https://orthodoxdelmarva.org/",
-        "emails": ["frjohn@orthodoxdelmarva.org"],
-        "phones": ["302-537-6055"],
-        "contact_sources": ["https://www.oca.org/parishes/oca-wa-feicts"],
+        "emails": [
+          "frjohn@orthodoxdelmarva.org"
+        ],
+        "phones": [
+          "302-537-6055"
+        ],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-wa-feicts"
+        ],
         "contact_checked": "2026-11-28",
         "services": [
           "6:00 PM Vespers. | Saturday Evening",
@@ -173,7 +207,9 @@
         "name": "St. Catherine the Great Martyr Church",
         "local": "St. Catherine the Great Martyr Church",
         "dedication": "St. Catherine the Great Martyr",
-        "address": ["433 Liberty St, Hagerstown, MD 21740"],
+        "address": [
+          "433 Liberty St, Hagerstown, MD 21740"
+        ],
         "country": "US",
         "sources": [
           "https://www.oca.org/parishes/state/MD",
@@ -181,16 +217,23 @@
         ],
         "checked": "2026-11-28",
         "site": "https://www.saintcatherineorthodoxchurch.org/",
-        "emails": ["frdbuck@juno.com", "pegasuskak@aol.com"],
+        "emails": [
+          "frdbuck@juno.com",
+          "pegasuskak@aol.com"
+        ],
         "phones": [
           "240-347-2333",
           "301-424-7730",
           "301-416-0464",
           "301-790-2616"
         ],
-        "contact_sources": ["https://www.oca.org/parishes/oca-wa-hgrscm"],
+        "contact_sources": [
+          "https://www.oca.org/parishes/oca-wa-hgrscm"
+        ],
         "contact_checked": "2026-11-28",
-        "languages": ["English"],
+        "languages": [
+          "English"
+        ],
         "services": [
           "6:30 PM Great Vespers. | Saturday Evening",
           "10:00 AM Divine Liturgy. | Sunday Morning",
@@ -212,7 +255,9 @@
         "name": "St. Andrew the Apostle Church",
         "local": "St. Andrew the Apostle Church",
         "dedication": "St. Andrew the Apostle",
-        "address": ["9111 River Rd, Potomac, MD 20854"],
+        "address": [
+          "9111 River Rd, Potomac, MD 20854"
+        ],
         "country": "US",
         "sources": [
           "https://www.oca.org/parishes/oca-ro-potsam",
@@ -226,13 +271,18 @@
           "contact@sfantulandrei.org",
           "pr.cosmin@yahoo.com"
         ],
-        "phones": ["301-365-3949", "301-300-4353"],
+        "phones": [
+          "301-365-3949",
+          "301-300-4353"
+        ],
         "contact_sources": [
           "https://www.oca.org/parishes/oca-ro-potsam",
           "https://sfantulandrei.org/contact-2/?lang=en"
         ],
         "contact_checked": "2026-11-28",
-        "languages": ["Romanian"],
+        "languages": [
+          "Romanian"
+        ],
         "services": [
           "8:30 PM online evening prayer and Bible reading. | Monday through Friday",
           "5:00 PM Great Vespers. | Saturday",
@@ -251,7 +301,9 @@
         "name": "St. Theodore Church",
         "local": "St. Theodore Church",
         "dedication": "St. Theodore",
-        "address": ["7101 Cipriano Road, Lanham, MD 20706-3808"],
+        "address": [
+          "7101 Cipriano Road, Lanham, MD 20706-3808"
+        ],
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
@@ -259,8 +311,13 @@
         ],
         "checked": "2026-11-28",
         "site": "https://sttheodores.org/",
-        "emails": ["office@sttheodores.org", "father@sttheodores.org"],
-        "phones": ["(301) 552-3540"],
+        "emails": [
+          "office@sttheodores.org",
+          "father@sttheodores.org"
+        ],
+        "phones": [
+          "(301) 552-3540"
+        ],
         "contact_sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
           "https://sttheodores.org/"
@@ -276,7 +333,9 @@
         "name": "Greek Orthodox Church of St. George",
         "local": "Greek Orthodox Church of St. George",
         "dedication": "St. George",
-        "address": ["7701 Bradley Boulevard, Bethesda, MD 20817-1442"],
+        "address": [
+          "7701 Bradley Boulevard, Bethesda, MD 20817-1442"
+        ],
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
@@ -284,8 +343,12 @@
         ],
         "checked": "2026-11-28",
         "site": "https://stgeorge.org/",
-        "emails": ["admin@stgeorge.org"],
-        "phones": ["(301) 469-7990"],
+        "emails": [
+          "admin@stgeorge.org"
+        ],
+        "phones": [
+          "(301) 469-7990"
+        ],
         "contact_sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
           "https://stgeorge.org/"
@@ -301,7 +364,9 @@
         "name": "Sts. Constantine & Helen of Washington, DC",
         "local": "Sts. Constantine & Helen of Washington, DC",
         "dedication": "Sts. Constantine and Helen",
-        "address": ["701 Norwood Road, Silver Spring, MD 20905-3801"],
+        "address": [
+          "701 Norwood Road, Silver Spring, MD 20905-3801"
+        ],
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
@@ -309,8 +374,13 @@
         ],
         "checked": "2026-11-28",
         "site": "https://www.schgoc.org/",
-        "emails": ["admin@schgocdc.org", "frd@schgocdc.org"],
-        "phones": ["(240) 389-1366"],
+        "emails": [
+          "admin@schgocdc.org",
+          "frd@schgocdc.org"
+        ],
+        "phones": [
+          "(240) 389-1366"
+        ],
         "contact_sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
           "https://www.schgoc.org/"
@@ -326,20 +396,30 @@
         "name": "Sts. Mary Magdalene & Markella Church",
         "local": "Sts. Mary Magdalene & Markella Church",
         "dedication": "Sts. Mary Magdalene and Markella",
-        "address": ["3716 Dublin Road, Darlington, MD 21034"],
+        "address": [
+          "3714 Dublin Road, Darlington, MD 21034"
+        ],
         "country": "US",
         "sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
-          "https://stsmm.org/"
+          "https://stsmm.org/contact-us",
+          "https://nj.goarch.org/parish",
+          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25"
         ],
         "checked": "2026-11-28",
         "site": "https://stsmm.org/",
-        "phones": ["410-457-0303"],
-        "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25"
+        "phones": [
+          "410-457-0303"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Darlington"
+        "contact_sources": [
+          "https://stsmm.org/contact-us",
+          "https://stsmm.org/",
+          "https://www.getgreece.com/churches/saints-mary-magdalene-and-markella-greek-orthodox-church-of-darlington-md"
+        ],
+        "contact_checked": "2026-12-16",
+        "seat": "Darlington",
+        "emails": [
+          "stsmmgoc@gmail.com"
+        ]
       },
       {
         "id": "us-md-goa-baltimore-annunciation",
@@ -349,7 +429,9 @@
         "name": "Annunciation Cathedral",
         "local": "Annunciation Cathedral",
         "dedication": "Annunciation",
-        "address": ["24 West Preston Street, Baltimore, MD 21201-5700"],
+        "address": [
+          "24 West Preston Street, Baltimore, MD 21201-5700"
+        ],
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
@@ -357,13 +439,19 @@
         ],
         "checked": "2026-11-28",
         "site": "https://annunciationbaltimore.org/",
-        "emails": ["assistant@annunciationbaltimore.org"],
-        "phones": ["(410) 727-1831"],
-        "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
-          "https://annunciationbaltimore.org/contact-us"
+        "emails": [
+          "assistant@annunciationbaltimore.org",
+          "office@annunciationbaltimore.org",
+          "fr.george@annunciationbaltimore.org"
         ],
-        "contact_checked": "2026-11-28",
+        "phones": [
+          "(410) 727-1831"
+        ],
+        "contact_sources": [
+          "https://annunciationbaltimore.org/Contact-Us",
+          "https://annunciationbaltimore.org/leadership"
+        ],
+        "contact_checked": "2026-12-16",
         "seat": "Baltimore"
       },
       {
@@ -374,20 +462,29 @@
         "name": "St. Nicholas Church",
         "local": "St. Nicholas Church",
         "dedication": "St. Nicholas",
-        "address": ["520 Ponca Street, Baltimore, MD 21224-4524"],
+        "address": [
+          "520 South Ponca Street, Baltimore, MD 21224-4524"
+        ],
         "country": "US",
         "sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
-          "https://stnicholasmd.org/"
+          "https://nj.goarch.org/parish",
+          "https://stnicholasmd.org/download/newsletter/KOINONIA/04-KOINONIA_2026.pdf#page=7",
+          "https://www.stnicholasmd.org/"
         ],
         "checked": "2026-11-28",
         "site": "https://stnicholasmd.org/",
-        "phones": ["(410) 633-5020"],
-        "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25"
+        "phones": [
+          "(410) 633-5020"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Baltimore"
+        "contact_sources": [
+          "https://stnicholasmd.org/download/newsletter/KOINONIA/04-KOINONIA_2026.pdf#page=7",
+          "https://stnicholasmd.org/download/newsletter/KOINONIA/05-KOINONIA_2022.pdf#page=22"
+        ],
+        "contact_checked": "2026-12-16",
+        "seat": "Baltimore",
+        "emails": [
+          "frmichael@stnicholasmd.org"
+        ]
       },
       {
         "id": "us-md-goa-baltimore-st-demetrios",
@@ -397,7 +494,9 @@
         "name": "St. Demetrios Church",
         "local": "St. Demetrios Church",
         "dedication": "St. Demetrios",
-        "address": ["2504 Cub Hill Rd, Baltimore, MD 21234-1006"],
+        "address": [
+          "2504 Cub Hill Rd, Baltimore, MD 21234-1006"
+        ],
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
@@ -405,8 +504,12 @@
         ],
         "checked": "2026-11-28",
         "site": "https://www.stdemetriosmd.org/",
-        "emails": ["saintdemetriosmd@gmail.com"],
-        "phones": ["(410) 661-1090"],
+        "emails": [
+          "saintdemetriosmd@gmail.com"
+        ],
+        "phones": [
+          "(410) 661-1090"
+        ],
         "contact_sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
           "https://www.stdemetriosmd.org/contact-us/"
@@ -422,20 +525,28 @@
         "name": "Sts. Constantine & Helen Church",
         "local": "Sts. Constantine & Helen Church",
         "dedication": "Sts. Constantine and Helen",
-        "address": ["2747 Riva Road, Annapolis, MD 21401-7202"],
+        "address": [
+          "2747 Riva Road, Annapolis, MD 21401-7202"
+        ],
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
           "https://www.schgochurch.org/new/"
         ],
         "checked": "2026-11-28",
-        "site": "https://www.schgochurch.org/new/",
-        "phones": ["(410) 573-2072"],
-        "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25"
+        "site": "https://www.schgochurch.org/",
+        "phones": [
+          "(410) 573-2072"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Annapolis"
+        "contact_sources": [
+          "https://www.schgochurch.org/contact/",
+          "https://nj.goarch.org/parish"
+        ],
+        "contact_checked": "2026-12-16",
+        "seat": "Annapolis",
+        "emails": [
+          "office@schgochurch.org"
+        ]
       },
       {
         "id": "us-md-goa-frederick-peter-paul",
@@ -445,7 +556,9 @@
         "name": "Sts. Peter and Paul Church",
         "local": "Sts. Peter and Paul Church",
         "dedication": "Sts. Peter and Paul",
-        "address": ["920 West 7th Street, Frederick, MD 21701-8518"],
+        "address": [
+          "920 West 7th Street, Frederick, MD 21701-8518"
+        ],
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
@@ -453,12 +566,19 @@
         ],
         "checked": "2026-11-28",
         "site": "https://www.stspeterpaul.net/",
-        "phones": ["(301) 663-0663"],
-        "contact_sources": [
-          "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25"
+        "phones": [
+          "(301) 663-0663"
         ],
-        "contact_checked": "2026-11-28",
-        "seat": "Frederick"
+        "contact_sources": [
+          "https://www.stspeterpaul.net/contact/",
+          "https://bulletinbuilder.org/stspeterpaul/current/20260531"
+        ],
+        "contact_checked": "2026-12-16",
+        "seat": "Frederick",
+        "emails": [
+          "secretary@stspeterpaul.net",
+          "frjohn@stspeterpaul.net"
+        ]
       },
       {
         "id": "us-md-goa-ocean-city-st-george",
@@ -468,7 +588,9 @@
         "name": "St. George Church",
         "local": "St. George Church",
         "dedication": "St. George",
-        "address": ["8805 Coastal Highway, Ocean City, MD 21842-2739"],
+        "address": [
+          "8805 Coastal Highway, Ocean City, MD 21842-2739"
+        ],
         "country": "US",
         "sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
@@ -476,14 +598,111 @@
         ],
         "checked": "2026-11-28",
         "site": "https://www.stgeorgebythesea.org/",
-        "emails": ["stgeorgeoc@gmail.com", "ocgocpriest@gmail.com"],
-        "phones": ["(410) 524-0990"],
+        "emails": [
+          "stgeorgeoc@gmail.com",
+          "ocgocpriest@gmail.com"
+        ],
+        "phones": [
+          "(410) 524-0990"
+        ],
         "contact_sources": [
           "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25",
           "https://www.stgeorgebythesea.org/contact_us"
         ],
         "contact_checked": "2026-11-28",
         "seat": "Ocean City"
+      },
+      {
+        "id": "us-md-goa-woodlawn-holy-resurrection-cemetery-chapel",
+        "parent": "us-md-goa-baltimore-annunciation",
+        "kind": "parish",
+        "rank": "Cemetery Chapel",
+        "name": "Chapel of the Holy Resurrection at the Greek Orthodox Cemetery",
+        "seat": "Woodlawn",
+        "country": "US",
+        "address": [
+          "5917 Windsor Mill Road, Baltimore, MD 21207"
+        ],
+        "sources": [
+          "https://annunciationbaltimore.org/cathedral-cemeteries",
+          "https://annunciationbaltimore.org/our-story",
+          "https://www.lillyandzeilerfuneralhome.com/obituaries/nitsa-morekas"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "410-727-1831"
+        ],
+        "emails": [
+          "office@annunciationbaltimore.org"
+        ],
+        "contact_sources": [
+          "https://annunciationbaltimore.org/cathedral-cemeteries",
+          "https://annunciationbaltimore.org/leadership"
+        ],
+        "contact_checked": "2026-12-16",
+        "local": "Chapel of the Holy Resurrection at the Greek Orthodox Cemetery",
+        "dedication": "Resurrection of Christ"
+      },
+      {
+        "id": "us-md-goa-baltimore-annunciation-holy-wisdom-chapel",
+        "parent": "us-md-goa-baltimore-annunciation",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Chapel of Holy Wisdom at Annunciation Greek Orthodox Cathedral",
+        "seat": "Baltimore",
+        "country": "US",
+        "address": [
+          "24 West Preston Street, Baltimore, MD 21201"
+        ],
+        "sources": [
+          "https://storage1.snappages.site/R8PPS2/assets/files/120-Yr-Anniversary-Insert.indd.pdf#page=2",
+          "https://pubsecure.lucidpress.com/eddad331-5862-4a3b-b944-17140e385858/document.pdf#page=2",
+          "https://annunciationbaltimore.org/Contact-Us"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "410-727-1831"
+        ],
+        "emails": [
+          "office@annunciationbaltimore.org"
+        ],
+        "contact_sources": [
+          "https://annunciationbaltimore.org/Contact-Us",
+          "https://annunciationbaltimore.org/leadership"
+        ],
+        "contact_checked": "2026-12-16",
+        "local": "Chapel of Holy Wisdom at Annunciation Greek Orthodox Cathedral",
+        "dedication": "Holy Wisdom"
+      },
+      {
+        "id": "us-md-goa-baltimore-st-demetrios-kyriaki-chapel",
+        "parent": "us-md-goa-baltimore-st-demetrios",
+        "kind": "parish",
+        "rank": "Chapel",
+        "name": "Saint Kyriaki Greek Orthodox Chapel",
+        "seat": "Baltimore",
+        "country": "US",
+        "address": [
+          "2504 Cub Hill Road, Baltimore, MD 21234"
+        ],
+        "sources": [
+          "https://www.stdemetriosmd.org/about-us/parish-history/",
+          "https://www.stdemetriosmd.org/contact-us/"
+        ],
+        "checked": "2026-12-16",
+        "phones": [
+          "410-661-1090"
+        ],
+        "emails": [
+          "saintdemetriosmd@gmail.com"
+        ],
+        "contact_sources": [
+          "https://www.stdemetriosmd.org/about-us/parish-history/",
+          "https://www.stdemetriosmd.org/contact-us/"
+        ],
+        "contact_checked": "2026-12-16",
+        "local": "Saint Kyriaki Greek Orthodox Chapel",
+        "dedication": "Saint Kyriaki"
       }
     ],
     "antiochian-na": [
@@ -495,14 +714,24 @@
         "name": "St. Mary Church",
         "local": "St. Mary Church",
         "dedication": "St. Mary",
-        "address": ["909 Shawan Rd, Hunt Valley, MD 21030-1308"],
+        "address": [
+          "909 Shawan Rd, Hunt Valley, MD 21030-1308"
+        ],
         "country": "US",
-        "sources": ["https://www.antiochian.org/parishes"],
+        "sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "checked": "2026-11-28",
         "site": "https://www.nativityofthetheotokos.org/",
-        "emails": ["secretary@nativityofthetheotokos.org"],
-        "phones": ["(410) 785-0909"],
-        "contact_sources": ["https://www.antiochian.org/parishes"],
+        "emails": [
+          "secretary@nativityofthetheotokos.org"
+        ],
+        "phones": [
+          "(410) 785-0909"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "contact_checked": "2026-11-28",
         "seat": "Hunt Valley"
       },
@@ -514,14 +743,24 @@
         "name": "St. John the Baptist Church",
         "local": "St. John the Baptist Church",
         "dedication": "St. John the Baptist",
-        "address": ["201 Main Street, Myersville, MD 21773"],
+        "address": [
+          "201 Main Street, Myersville, MD 21773"
+        ],
         "country": "US",
-        "sources": ["https://www.antiochian.org/parishes"],
+        "sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "checked": "2026-11-28",
         "site": "https://stjohnbaptistorthodox.org/",
-        "emails": ["frjameshamrick@gmail.com"],
-        "phones": ["(301) 509-0812"],
-        "contact_sources": ["https://www.antiochian.org/parishes"],
+        "emails": [
+          "frjameshamrick@gmail.com"
+        ],
+        "phones": [
+          "(301) 509-0812"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "contact_checked": "2026-11-28",
         "seat": "Myersville"
       },
@@ -533,14 +772,24 @@
         "name": "Holy Cross Church",
         "local": "Holy Cross Church",
         "dedication": "Holy Cross",
-        "address": ["105 N Camp Meade Rd, Linthicum, MD 21090-2142"],
+        "address": [
+          "105 N Camp Meade Rd, Linthicum, MD 21090-2142"
+        ],
         "country": "US",
-        "sources": ["https://www.antiochian.org/parishes"],
+        "sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "checked": "2026-11-28",
         "site": "https://www.holycrossonline.org/",
-        "emails": ["frjoshua@holycrossonline.org"],
-        "phones": ["(410) 850-5090"],
-        "contact_sources": ["https://www.antiochian.org/parishes"],
+        "emails": [
+          "frjoshua@holycrossonline.org"
+        ],
+        "phones": [
+          "(410) 850-5090"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "contact_checked": "2026-11-28",
         "seat": "Linthicum"
       },
@@ -552,14 +801,24 @@
         "name": "St. Gregory Church",
         "local": "St. Gregory Church",
         "dedication": "St. Gregory",
-        "address": ["13407 Roxbury Rd, Silver Spring, MD 20901-3037"],
+        "address": [
+          "13407 Roxbury Rd, Silver Spring, MD 20901-3037"
+        ],
         "country": "US",
-        "sources": ["https://www.antiochian.org/parishes"],
+        "sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "checked": "2026-11-28",
         "site": "https://www.stgregoryoc.org/",
-        "emails": ["frnicholas@aol.com"],
-        "phones": ["(301) 288-4798"],
-        "contact_sources": ["https://www.antiochian.org/parishes"],
+        "emails": [
+          "frnicholas@aol.com"
+        ],
+        "phones": [
+          "(301) 288-4798"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "contact_checked": "2026-11-28",
         "seat": "Silver Spring"
       },
@@ -571,14 +830,24 @@
         "name": "St. James Orthodox Christian Church",
         "local": "St. James Orthodox Christian Church",
         "dedication": "St. James",
-        "address": ["30 York Street, Taneytown, MD 21787-2147"],
+        "address": [
+          "30 York Street, Taneytown, MD 21787-2147"
+        ],
         "country": "US",
-        "sources": ["https://www.antiochian.org/parishes"],
+        "sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "checked": "2026-11-28",
         "site": "https://www.stjamesorthodoxchurch.org/",
-        "emails": ["apostlejamesorthodoxchurch@gmail.com"],
-        "phones": ["(443) 821-7246"],
-        "contact_sources": ["https://www.antiochian.org/parishes"],
+        "emails": [
+          "apostlejamesorthodoxchurch@gmail.com"
+        ],
+        "phones": [
+          "(443) 821-7246"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "contact_checked": "2026-11-28",
         "seat": "Taneytown"
       },
@@ -590,14 +859,24 @@
         "name": "St. Thekla Antiochian Orthodox Church",
         "local": "St. Thekla Antiochian Orthodox Church",
         "dedication": "St. Thekla",
-        "address": ["22005 Church St, Hillsboro, MD 21641"],
+        "address": [
+          "22005 Church St, Hillsboro, MD 21641"
+        ],
         "country": "US",
-        "sources": ["https://www.antiochian.org/parishes"],
+        "sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "checked": "2026-11-28",
         "site": "https://stthekla.org/",
-        "emails": ["info@stthekla.org"],
-        "phones": ["(443) 221-4888"],
-        "contact_sources": ["https://www.antiochian.org/parishes"],
+        "emails": [
+          "info@stthekla.org"
+        ],
+        "phones": [
+          "(443) 221-4888"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "contact_checked": "2026-11-28",
         "seat": "Hillsboro"
       },
@@ -609,14 +888,24 @@
         "name": "Ss. Peter and Paul Church",
         "local": "Ss. Peter and Paul Church",
         "dedication": "Ss. Peter and Paul",
-        "address": ["10620 River Rd, Potomac, MD 20854-4165"],
+        "address": [
+          "10620 River Rd, Potomac, MD 20854-4165"
+        ],
         "country": "US",
-        "sources": ["https://www.antiochian.org/parishes"],
+        "sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "checked": "2026-11-28",
         "site": "https://www.peterpaulpotomac.org/",
-        "emails": ["office@peterpaulpotomac.org"],
-        "phones": ["(301) 765-3400"],
-        "contact_sources": ["https://www.antiochian.org/parishes"],
+        "emails": [
+          "office@peterpaulpotomac.org"
+        ],
+        "phones": [
+          "(301) 765-3400"
+        ],
+        "contact_sources": [
+          "https://www.antiochian.org/parishes"
+        ],
         "contact_checked": "2026-11-28",
         "seat": "Potomac"
       }
@@ -630,7 +919,9 @@
         "name": "St. Luke Serbian Orthodox Church",
         "local": "ST LUKE SERBIAN ORTHODOX CHURCH",
         "dedication": "St. Luke",
-        "address": ["10660 River Road, Potomac, MD 20854"],
+        "address": [
+          "10660 River Road, Potomac, MD 20854"
+        ],
         "country": "US",
         "sources": [
           "https://www.serborth.org/parishes?sortby=state",
@@ -638,9 +929,15 @@
         ],
         "checked": "2026-11-28",
         "site": "https://serbianchurchdc.org/",
-        "emails": ["frvasilije@gmail.com"],
-        "phones": ["301-299-2704"],
-        "contact_sources": ["https://www.serborth.org/parishes?type=details&id=309"],
+        "emails": [
+          "frvasilije@gmail.com"
+        ],
+        "phones": [
+          "301-299-2704"
+        ],
+        "contact_sources": [
+          "https://www.serborth.org/parishes?type=details&id=309"
+        ],
         "contact_checked": "2026-11-28",
         "seat": "Potomac"
       }
@@ -654,7 +951,9 @@
         "name": "Holy Apostles Church",
         "local": "Holy Apostles Church",
         "dedication": "Holy Apostles",
-        "address": ["10760 Baltimore Avenue, Beltsville, MD 20705"],
+        "address": [
+          "10760 Baltimore Avenue, Beltsville, MD 20705"
+        ],
         "country": "US",
         "sources": [
           "https://eadiocese.org/maryland.html",
@@ -663,9 +962,15 @@
         ],
         "checked": "2026-11-28",
         "site": "https://holyapostlesorthodoxchurch.org/",
-        "emails": ["frchrisjohnson@holyapostlesorthodoxchurch.org"],
-        "phones": ["(443) 472-0512"],
-        "contact_sources": ["https://eadiocese.org/parishes.html?type=details&id=42"],
+        "emails": [
+          "frchrisjohnson@holyapostlesorthodoxchurch.org"
+        ],
+        "phones": [
+          "(443) 472-0512"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes.html?type=details&id=42"
+        ],
         "contact_checked": "2026-11-28",
         "seat": "Beltsville"
       },
@@ -677,15 +982,21 @@
         "name": "Holy Transfiguration Church",
         "local": "Holy Transfiguration Church",
         "dedication": "Holy Transfiguration",
-        "address": ["2201 E Baltimore Street, Baltimore, MD 21231"],
+        "address": [
+          "2201 E Baltimore Street, Baltimore, MD 21231"
+        ],
         "country": "US",
         "sources": [
           "https://eadiocese.org/maryland.html",
           "https://eadiocese.org/parishes.html?type=details&id=41"
         ],
         "checked": "2026-11-28",
-        "phones": ["(202) 386-2561"],
-        "contact_sources": ["https://eadiocese.org/parishes.html?type=details&id=41"],
+        "phones": [
+          "(202) 386-2561"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes.html?type=details&id=41"
+        ],
         "contact_checked": "2026-11-28",
         "seat": "Baltimore"
       },
@@ -697,7 +1008,9 @@
         "name": "St. Thecla Church",
         "local": "St. Thecla Church",
         "dedication": "St. Thecla",
-        "address": ["11510 Georgia Avenue, Suite LLA, Wheaton, MD 20902"],
+        "address": [
+          "11510 Georgia Avenue, Suite LLA, Wheaton, MD 20902"
+        ],
         "country": "US",
         "sources": [
           "https://eadiocese.org/maryland.html",
@@ -706,11 +1019,19 @@
         ],
         "checked": "2026-11-28",
         "site": "https://st-thecla.org/",
-        "emails": ["frjohn@st-thecla.org"],
-        "phones": ["(240) 776-2959"],
-        "contact_sources": ["https://eadiocese.org/parishes.html?type=details&id=126"],
+        "emails": [
+          "frjohn@st-thecla.org"
+        ],
+        "phones": [
+          "(240) 776-2959"
+        ],
+        "contact_sources": [
+          "https://eadiocese.org/parishes.html?type=details&id=126"
+        ],
         "contact_checked": "2026-11-28",
-        "services": ["8:40 AM Hours and Divine Liturgy. | Sunday"],
+        "services": [
+          "8:40 AM Hours and Divine Liturgy. | Sunday"
+        ],
         "seat": "Wheaton"
       }
     ],
@@ -723,15 +1044,21 @@
         "name": "St. Michael Parish",
         "local": "St. Michael Parish",
         "dedication": "St. Michael",
-        "address": ["2019 Gough St, Baltimore, MD 21231"],
+        "address": [
+          "2019 Gough St, Baltimore, MD 21231"
+        ],
         "country": "US",
         "sources": [
           "https://www.uocofusa.org/directories_parishes",
           "https://www.uocofusa.org/news/4209/Ukrainian%2BOrthodox%2BFaithful%2Bin%2BBaltimore%2C%2BMD%2BCelebrate%2Bthe%2B75th%2BAnniversary%2Bof%2BHoly%2BArchangel%2BMichael%2BChurch"
         ],
         "checked": "2026-11-28",
-        "phones": ["410-327-2840"],
-        "contact_sources": ["https://www.uocofusa.org/directories_parishes"],
+        "phones": [
+          "410-327-2840"
+        ],
+        "contact_sources": [
+          "https://www.uocofusa.org/directories_parishes"
+        ],
         "contact_checked": "2026-11-28",
         "founded": "Founded 1949",
         "seat": "Baltimore"
@@ -744,7 +1071,9 @@
         "name": "Four Evangelists Parish",
         "local": "Four Evangelists Parish",
         "dedication": "Four Evangelists",
-        "address": ["528 North Hickory Ave, Bel Air, MD 21014"],
+        "address": [
+          "528 North Hickory Ave, Bel Air, MD 21014"
+        ],
         "country": "US",
         "sources": [
           "https://www.uocofusa.org/directories_parishes",
@@ -753,14 +1082,21 @@
         ],
         "checked": "2026-11-28",
         "site": "https://4evangelists.com/",
-        "emails": ["fr.gregory@4evangelists.com", "info@4evangelists.com"],
-        "phones": ["410-588-5885"],
+        "emails": [
+          "fr.gregory@4evangelists.com",
+          "info@4evangelists.com"
+        ],
+        "phones": [
+          "410-588-5885"
+        ],
         "contact_sources": [
           "https://www.uocofusa.org/directories_parishes",
           "https://4evangelists.com/contact/"
         ],
         "contact_checked": "2026-11-28",
-        "languages": ["English"],
+        "languages": [
+          "English"
+        ],
         "seat": "Bel Air"
       },
       {
@@ -771,7 +1107,9 @@
         "name": "St. Andrew Cathedral",
         "local": "St. Andrew Cathedral",
         "dedication": "St. Andrew",
-        "address": ["15100 New Hampshire Ave, Silver Spring, MD 20905"],
+        "address": [
+          "15100 New Hampshire Ave, Silver Spring, MD 20905"
+        ],
         "country": "US",
         "sources": [
           "https://www.uocofusa.org/directories_parishes",
@@ -787,14 +1125,22 @@
           "hall@standrewuoc.org",
           "charities@standrewuoc.org"
         ],
-        "phones": ["301-384-9192", "301-658-2202"],
+        "phones": [
+          "301-384-9192",
+          "301-658-2202"
+        ],
         "contact_sources": [
           "https://www.uocofusa.org/directories_parishes",
           "https://standrewuoc.org/contact"
         ],
         "contact_checked": "2026-11-28",
-        "languages": ["Ukrainian", "English"],
-        "services": ["10:00 AM Divine Liturgy in Ukrainian and English. | Sunday"],
+        "languages": [
+          "Ukrainian",
+          "English"
+        ],
+        "services": [
+          "10:00 AM Divine Liturgy in Ukrainian and English. | Sunday"
+        ],
         "founded": "Founded 1949",
         "seat": "Silver Spring"
       },
@@ -806,7 +1152,9 @@
         "name": "Holy Trinity Mission",
         "local": "Holy Trinity Mission",
         "dedication": "Holy Trinity",
-        "address": ["7927 Circle Road, Whaleyville, MD 21872"],
+        "address": [
+          "7927 Circle Road, Whaleyville, MD 21872"
+        ],
         "country": "US",
         "sources": [
           "https://www.uocofusa.org/directories_parishes",
@@ -814,15 +1162,25 @@
         ],
         "checked": "2026-11-28",
         "site": "https://holytrinityuoc.com/",
-        "emails": ["holytrinityuoc@gmail.com"],
-        "phones": ["973-214-1470", "302-383-5601", "302-798-7935"],
+        "emails": [
+          "holytrinityuoc@gmail.com"
+        ],
+        "phones": [
+          "973-214-1470",
+          "302-383-5601",
+          "302-798-7935"
+        ],
         "contact_sources": [
           "https://www.uocofusa.org/directories_parishes",
           "https://holytrinityuoc.com/"
         ],
         "contact_checked": "2026-11-28",
-        "languages": ["English"],
-        "services": ["10:00 AM Divine Liturgy in English. | Sunday"],
+        "languages": [
+          "English"
+        ],
+        "services": [
+          "10:00 AM Divine Liturgy in English. | Sunday"
+        ],
         "seat": "Whaleyville"
       }
     ],
@@ -835,7 +1193,9 @@
         "name": "St. Thomas the Apostle Mission",
         "local": "St. Thomas the Apostle Mission",
         "dedication": "St. Thomas the Apostle",
-        "address": ["4419 Leonardtown Road, Waldorf, MD 20601"],
+        "address": [
+          "4419 Leonardtown Road, Waldorf, MD 20601"
+        ],
         "country": "US",
         "sources": [
           "https://www.acrod.org/directories/parishview?parish=0056",
@@ -844,14 +1204,21 @@
         ],
         "checked": "2026-11-28",
         "site": "https://apostlethomas.org/",
-        "emails": ["frseamus@tuta.com"],
-        "phones": ["301-638-5035", "703-598-6729"],
+        "emails": [
+          "frseamus@tuta.com"
+        ],
+        "phones": [
+          "301-638-5035",
+          "703-598-6729"
+        ],
         "contact_sources": [
           "https://www.acrod.org/directories/parishview?parish=0056",
           "https://www.apostlethomas.org/contact"
         ],
         "contact_checked": "2026-11-28",
-        "languages": ["English"],
+        "languages": [
+          "English"
+        ],
         "services": [
           "4:30 PM Confession; 5:00 PM Great Vespers. | Saturday",
           "8:45 AM Matins; 9:30 AM Sunday School; 10:00 AM Divine Liturgy. | Sunday",
@@ -868,7 +1235,9 @@
         "name": "Holy Resurrection Church",
         "local": "Holy Resurrection Church",
         "dedication": "Holy Resurrection",
-        "address": ["10201 Democracy Blvd, Potomac, MD 20854"],
+        "address": [
+          "10201 Democracy Blvd, Potomac, MD 20854"
+        ],
         "country": "US",
         "sources": [
           "https://www.acrod.org/directories/parishview?parish=0057",
@@ -877,8 +1246,13 @@
         ],
         "checked": "2026-11-28",
         "site": "https://holyresurrection.com/",
-        "emails": ["frzarynow@gmail.com"],
-        "phones": ["301-299-5120", "301-367-9051"],
+        "emails": [
+          "frzarynow@gmail.com"
+        ],
+        "phones": [
+          "301-299-5120",
+          "301-367-9051"
+        ],
         "contact_sources": [
           "https://www.acrod.org/directories/parishview?parish=0057",
           "https://www.holyresurrection.com/contact_info"
@@ -901,7 +1275,9 @@
         "name": "Holy Trinity Russian Orthodox Church",
         "local": "Holy Trinity Russian Orthodox Church",
         "dedication": "Holy Trinity",
-        "address": ["1723 East Fairmount Avenue, Baltimore, MD 21231"],
+        "address": [
+          "1723 East Fairmount Avenue, Baltimore, MD 21231"
+        ],
         "country": "US",
         "sources": [
           "https://mospatusa.com/parishdirectory.html",
@@ -910,8 +1286,14 @@
         ],
         "checked": "2026-11-28",
         "site": "https://www.holytrinityorthodox.com/",
-        "emails": ["rector@holytrinityorthodox.com", "frjohnv@verizon.net"],
-        "phones": ["410-276-6171", "443-527-7067"],
+        "emails": [
+          "rector@holytrinityorthodox.com",
+          "frjohnv@verizon.net"
+        ],
+        "phones": [
+          "410-276-6171",
+          "443-527-7067"
+        ],
         "contact_sources": [
           "https://mospatusa.com/parishdirectory.html",
           "https://www.holytrinityorthodox.com/htc/contact-us/"
@@ -932,7 +1314,9 @@
         "name": "Saints Peter and Paul Chapel",
         "local": "Saints Peter and Paul Chapel",
         "dedication": "Saints Peter and Paul",
-        "address": ["6480 Elibank Drive, Elkridge, MD 21075"],
+        "address": [
+          "6480 Elibank Drive, Elkridge, MD 21075"
+        ],
         "country": "US",
         "sources": [
           "https://mospatusa.com/parishdirectory.html",
@@ -941,9 +1325,18 @@
         ],
         "checked": "2026-11-28",
         "site": "https://www.holytrinityorthodox.com/htc/about/cemetery/",
-        "emails": ["frjohnv@verizon.net", "mcmickel@verizon.net"],
-        "phones": ["410-276-6171", "443-527-7067", "443-613-0282"],
-        "contact_sources": ["https://www.holytrinityorthodox.com/htc/contact-us/"],
+        "emails": [
+          "frjohnv@verizon.net",
+          "mcmickel@verizon.net"
+        ],
+        "phones": [
+          "410-276-6171",
+          "443-527-7067",
+          "443-613-0282"
+        ],
+        "contact_sources": [
+          "https://www.holytrinityorthodox.com/htc/contact-us/"
+        ],
         "contact_checked": "2026-11-28",
         "services": [
           "Recurring Divine Liturgies and other services are held in the chapel according to the parish calendar."

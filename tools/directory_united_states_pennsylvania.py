@@ -27,6 +27,7 @@ CANDIDATE_LEDGER = (
 OHIO_DATA = ROOT / "tools" / "directory_united_states_ohio.json"
 WEST_VIRGINIA_MODULE = ROOT / "tools" / "directory_united_states.py"
 CHECKED = "2026-11-28"
+GOARCH_CONTACT_REVIEW_DATE = "2026-12-16"
 EXPECTED_TOTAL = 216
 
 EXPECTED_COUNTS = {
@@ -115,7 +116,7 @@ def clean(row):
         if not all(url.startswith("https://") for url in contact_sources):
             raise ValueError("%s carries a non-HTTPS contact source" %
                              out.get("id"))
-        if out.get("contact_checked") != CHECKED:
+        if out.get("contact_checked") not in {CHECKED, GOARCH_CONTACT_REVIEW_DATE}:
             raise ValueError("%s has an undated contact" % out.get("id"))
     elif out.get("contact_sources") or out.get("contact_checked"):
         raise ValueError("%s has contact metadata without a contact" %

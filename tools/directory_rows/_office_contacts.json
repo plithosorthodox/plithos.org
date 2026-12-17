@@ -1676,15 +1676,17 @@
   },
   "ep-denver": {
     "emails": [
-      "metropolis@denver.goarch.org"
+      "metropolis@denver.goarch.org",
+      "metropolitan@denver.goarch.org"
     ],
     "phones": [
       "303-333-7794"
     ],
     "contact_sources": [
-      "https://www.denver.goarch.org/metropolis-staff"
+      "https://www.denver.goarch.org/clergy-directory",
+      "https://www.denver.goarch.org/"
     ],
-    "contact_checked": "2026-12-13",
+    "contact_checked": "2026-12-16",
     "site": "https://www.denver.goarch.org/",
     "founded": [
       "Established in 1979"
@@ -1693,6 +1695,10 @@
       "https://ec-patr.org/en/entities/holy-metropolis-of-denver/",
       "https://ec-patr.org/entities/iera-mitropoli-ntenver/",
       "https://www.denver.goarch.org/about/metropolis"
+    ],
+    "address": [
+      "4550 East Alameda Avenue",
+      "Denver, CO 80246"
     ]
   },
   "ep-derkoi": {

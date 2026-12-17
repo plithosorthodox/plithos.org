@@ -7,21 +7,22 @@
   "published_summary": {
     "oca-bulgarian": 1,
     "oca-washington": 1,
-    "goarch": 1,
+    "goarch": 2,
     "antiochian-na": 1,
     "ru-eastern-america-rocor": 1,
     "ge-north-america": 1,
-    "worship_bodies": 6
+    "worship_bodies": 7
   },
   "type_summary": {
     "Church": 3,
-    "Cathedral": 3
+    "Cathedral": 3,
+    "Chapel": 1
   },
   "contact_summary": {
     "with_body_site": 5,
-    "with_email": 6,
-    "with_phone": 6,
-    "with_any_contact": 6
+    "with_email": 7,
+    "with_phone": 7,
+    "with_any_contact": 7
   },
   "assembly_comparison": {
     "dated_listings": 4,
@@ -89,19 +90,26 @@
       "parent": "goarch",
       "current_count": 1,
       "result": "The current GOARCH District of Columbia roster names Saint Sophia Cathedral, which is published directly under the Archdiocese because it belongs to the Archdiocesan District.",
-      "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=10"]
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=10"
+      ],
+      "published_count": 2
     },
     {
       "parent": "antiochian-na",
       "current_count": 1,
       "result": "The current Antiochian directory names one District body, St. George Church, which is published. St. Gregory is currently in Maryland and is held from this District audit.",
-      "sources": ["https://www.antiochian.us/parishes"]
+      "sources": [
+        "https://www.antiochian.us/parishes"
+      ]
     },
     {
       "parent": "ru-eastern-america-rocor",
       "current_count": 1,
       "result": "The current ROCOR directory names one parish cathedral and one cemetery chapel in the District. The cathedral is published and the cemetery-only body is held separately.",
-      "sources": ["https://eadiocese.org/churches?ds_state=DC"]
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=DC"
+      ]
     },
     {
       "parent": "ge-north-america",
@@ -116,55 +124,73 @@
       "parent": "acrod",
       "current_count": 0,
       "result": "The current ACROD District of Columbia search returns no body.",
-      "sources": ["https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=DC&deanery=&searchType=parish"]
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?parish=&clergy=&city=&state=DC&deanery=&searchType=parish"
+      ]
     },
     {
       "parent": "serbian-eastern",
       "current_count": 0,
       "result": "The current Serbian parish directory names no body in the District of Columbia.",
-      "sources": ["https://www.serborth.org/parishes?sortby=state"]
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state"
+      ]
     },
     {
       "parent": "uoc-usa",
       "current_count": 0,
       "result": "The current UOCUSA directory names no body in the District of Columbia.",
-      "sources": ["https://uocofusa.org/directories_parishes"]
+      "sources": [
+        "https://uocofusa.org/directories_parishes"
+      ]
     },
     {
       "parent": "mp-parishes-usa",
       "current_count": 0,
       "result": "The current Moscow Patriarchal Parishes roster names no body in the District of Columbia.",
-      "sources": ["https://mospatusa.com/parishdirectory.html"]
+      "sources": [
+        "https://mospatusa.com/parishdirectory.html"
+      ]
     },
     {
       "parent": "romanian-americas",
       "current_count": 0,
       "result": "The current Romanian Orthodox Metropolia of the Americas directory names no body in the District of Columbia.",
-      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
     },
     {
       "parent": "bulgarian-usa",
       "current_count": 0,
       "result": "The current Bulgarian Patriarchate diocesan roster names no separate body in the District of Columbia. The OCA Bulgarian Diocese church is counted separately.",
-      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
     },
     {
       "parent": "mk-america-canada",
       "current_count": 0,
       "result": "The current Macedonian American and Canadian diocesan list names no body in the District of Columbia.",
-      "sources": ["https://www.m-p-c.org/?page_id=164"]
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
     },
     {
       "parent": "ukraine-ocu",
       "current_count": 0,
       "result": "The current Orthodox Church of Ukraine diaspora parish list names no body in the District of Columbia.",
-      "sources": ["https://uockp.net/parishes"]
+      "sources": [
+        "https://uockp.net/parishes"
+      ]
     },
     {
       "parent": "albanian-americas",
       "current_count": 0,
       "result": "The current Albanian Orthodox Diocese of the Americas directory names no body in the District of Columbia.",
-      "sources": ["https://albanianarchdiocese.org/parishes"]
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
     },
     {
       "parent": "ep-palestinian-jordanian-vicariate",
@@ -194,14 +220,18 @@
       "location": "Rock Creek Church Rd and Webster St NW, Washington, DC 20011",
       "status": "held cemetery-only",
       "exact_exclusion_reason": "The current ROCOR directory identifies a cemetery chapel whose services are conducted by clergy of St. John the Baptist Cathedral. It is retained for verification and not published as a separate regular worship body.",
-      "sources": ["https://eadiocese.org/churches?ds_state=DC"]
+      "sources": [
+        "https://eadiocese.org/churches?ds_state=DC"
+      ]
     }
   ],
   "decisions": [
     {
       "scope": "St. George OCA address",
       "result": "The OCA roster establishes the current church but publishes only a mailing address. That address is retained exactly as a mailing address rather than inventing a worship location.",
-      "sources": ["https://www.oca.org/parishes/oca-bu-wdcsgc"]
+      "sources": [
+        "https://www.oca.org/parishes/oca-bu-wdcsgc"
+      ]
     },
     {
       "scope": "St. Tamar relocation",
@@ -221,5 +251,11 @@
         "https://www.antiochian.us/parishes"
       ]
     }
-  ]
+  ],
+  "current_greek_orthodox_review": {
+    "checked": "2026-12-16",
+    "matched_roster_cathedrals": 1,
+    "additional_chapel": "us-dc-goa-saint-sophia-cathedral-chapel",
+    "note": "Use the Cathedral office phone. The text-to-give number is removed."
+  }
 }

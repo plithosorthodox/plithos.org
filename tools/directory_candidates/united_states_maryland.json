@@ -6,21 +6,22 @@
   "published_summary": {
     "oca-washington": 6,
     "oca-romanian": 1,
-    "ep-new-jersey": 10,
+    "ep-new-jersey": 13,
     "antiochian-na": 7,
     "serbian-eastern": 1,
     "ru-eastern-america-rocor": 3,
     "uoc-usa": 4,
     "acrod": 2,
     "mp-parishes-usa": 2,
-    "worship_bodies": 36
+    "worship_bodies": 39
   },
   "type_summary": {
     "Church": 28,
     "Parish": 2,
     "Cathedral": 2,
     "Mission": 3,
-    "Chapel": 1
+    "Chapel": 3,
+    "Cemetery Chapel": 1
   },
   "assembly_comparison": {
     "dated_listings": 35,
@@ -98,7 +99,9 @@
       "parent": "oca-washington",
       "current_count": 6,
       "result": "Current Maryland roster published.",
-      "sources": ["https://www.oca.org/parishes/state/MD"]
+      "sources": [
+        "https://www.oca.org/parishes/state/MD"
+      ]
     },
     {
       "parent": "oca-romanian",
@@ -113,31 +116,42 @@
       "parent": "oca",
       "current_count": 0,
       "result": "The current OCA state roster lists no Maryland stavropegial body or body under another OCA diocese.",
-      "sources": ["https://www.oca.org/parishes/state/MD"]
+      "sources": [
+        "https://www.oca.org/parishes/state/MD"
+      ]
     },
     {
       "parent": "ep-new-jersey",
       "current_count": 10,
       "result": "Current Maryland roster published.",
-      "sources": ["https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25"]
+      "sources": [
+        "https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=25"
+      ],
+      "published_count": 13
     },
     {
       "parent": "antiochian-na",
       "current_count": 7,
       "result": "Current Maryland roster published.",
-      "sources": ["https://www.antiochian.org/parishes"]
+      "sources": [
+        "https://www.antiochian.org/parishes"
+      ]
     },
     {
       "parent": "serbian-eastern",
       "current_count": 1,
       "result": "Current Maryland roster published.",
-      "sources": ["https://www.serborth.org/parishes?sortby=state"]
+      "sources": [
+        "https://www.serborth.org/parishes?sortby=state"
+      ]
     },
     {
       "parent": "ru-eastern-america-rocor",
       "current_count": 3,
       "result": "Current Maryland roster published.",
-      "sources": ["https://eadiocese.org/maryland.html"]
+      "sources": [
+        "https://eadiocese.org/maryland.html"
+      ]
     },
     {
       "parent": "ru-mid-america-rocor",
@@ -152,13 +166,17 @@
       "parent": "uoc-usa",
       "current_count": 4,
       "result": "Current Maryland roster published.",
-      "sources": ["https://www.uocofusa.org/directories_parishes"]
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes"
+      ]
     },
     {
       "parent": "acrod",
       "current_count": 2,
       "result": "Current Maryland roster published.",
-      "sources": ["https://www.acrod.org/directories/search/parishes?state=MD&searchType=parish"]
+      "sources": [
+        "https://www.acrod.org/directories/search/parishes?state=MD&searchType=parish"
+      ]
     },
     {
       "parent": "mp-parishes-usa",
@@ -173,13 +191,17 @@
       "parent": "romanian-americas",
       "current_count": 0,
       "result": "No Maryland body listed.",
-      "sources": ["https://www.mitropolia.us/index.php/en/structure/parish-directory"]
+      "sources": [
+        "https://www.mitropolia.us/index.php/en/structure/parish-directory"
+      ]
     },
     {
       "parent": "bulgarian-usa",
       "current_count": 0,
       "result": "No Maryland body listed.",
-      "sources": ["https://www.bulgariandiocese.org/parishdirectory"]
+      "sources": [
+        "https://www.bulgariandiocese.org/parishdirectory"
+      ]
     },
     {
       "parent": "ge-north-america",
@@ -194,19 +216,25 @@
       "parent": "mk-america-canada",
       "current_count": 0,
       "result": "No Maryland body listed.",
-      "sources": ["https://www.m-p-c.org/?page_id=164"]
+      "sources": [
+        "https://www.m-p-c.org/?page_id=164"
+      ]
     },
     {
       "parent": "ukraine-ocu",
       "current_count": 0,
       "result": "No Maryland body listed.",
-      "sources": ["https://uockp.net/parishes"]
+      "sources": [
+        "https://uockp.net/parishes"
+      ]
     },
     {
       "parent": "albanian-americas",
       "current_count": 0,
       "result": "No Maryland body listed.",
-      "sources": ["https://albanianarchdiocese.org/parishes"]
+      "sources": [
+        "https://albanianarchdiocese.org/parishes"
+      ]
     }
   ],
   "candidates": [
@@ -242,7 +270,9 @@
       "older_location": "10920 Bangor Pl, Kensington, MD 20895-1107",
       "status": "held outside canonical approval and location unconfirmed",
       "exact_exclusion_reason": "The Assembly of Bishops states that the former Georgian monastery operates outside canonical approval and identifies it with Union Bridge, while older material places it in Kensington.",
-      "sources": ["https://www.assemblyofbishops.org/news/2025/aob-xiv-press-release"]
+      "sources": [
+        "https://www.assemblyofbishops.org/news/2025/aob-xiv-press-release"
+      ]
     },
     {
       "candidate_id": "us-md-uoc-baltimore-saint-michael-site",
@@ -251,7 +281,9 @@
       "status": "stale site excluded",
       "exact_exclusion_reason": "The older body domain does not resolve. The current UOC of USA roster and public phone are retained on the published row.",
       "url": "http://www.stmichael-blagovist.org",
-      "sources": ["https://www.uocofusa.org/directories_parishes"]
+      "sources": [
+        "https://www.uocofusa.org/directories_parishes"
+      ]
     }
   ],
   "decisions": [
@@ -295,7 +327,9 @@
       "row_id": "us-md-mp-saints-peter-paul-chapel",
       "decision": "Publish the recurring cemetery chapel as a separate worship body.",
       "reason": "The parish maintains a dedicated chapel page, current contacts, and recurring Divine Liturgies at its distinct Elkridge address.",
-      "sources": ["https://www.holytrinityorthodox.com/htc/about/cemetery/"]
+      "sources": [
+        "https://www.holytrinityorthodox.com/htc/about/cemetery/"
+      ]
     }
   ],
   "omitted_own_sites": [
@@ -318,5 +352,22 @@
       "url": "https://holytrinityuoc.com/",
       "warning": "The current body site was reachable only when certificate verification was bypassed because the presented chain was not trusted by the audit host."
     }
-  ]
+  ],
+  "current_greek_orthodox_review": {
+    "checked": "2026-12-16",
+    "roster": "https://nj.goarch.org/parish",
+    "matched_roster_parishes": 10,
+    "additional_chapels": [
+      "us-md-goa-woodlawn-holy-resurrection-cemetery-chapel",
+      "us-md-goa-baltimore-annunciation-holy-wisdom-chapel",
+      "us-md-goa-baltimore-st-demetrios-kyriaki-chapel"
+    ],
+    "updated": [
+      "us-md-goa-baltimore-annunciation",
+      "us-md-goa-baltimore-st-nicholas",
+      "us-md-goa-darlington-mary-magdalene-markella",
+      "us-md-goa-annapolis-constantine-helen",
+      "us-md-goa-frederick-peter-paul"
+    ]
+  }
 }

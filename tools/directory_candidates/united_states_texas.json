@@ -7,26 +7,26 @@
   "published_summary": {
     "oca-south": 19,
     "oca-romanian": 3,
-    "ep-denver": 18,
+    "ep-denver": 19,
     "antiochian-na": 22,
     "ru-mid-america-rocor": 11,
     "serbian-midwestern": 5,
     "romanian-americas": 3,
     "ukraine-ocu": 1,
-    "worship_bodies": 82
+    "worship_bodies": 83
   },
   "type_summary": {
     "Church": 55,
-    "Mission": 21,
+    "Mission": 22,
     "Monastery": 3,
     "Cathedral": 2,
     "Chapel": 1
   },
   "contact_summary": {
-    "with_body_site": 76,
-    "with_email": 63,
-    "with_phone": 78,
-    "with_any_contact": 80
+    "with_body_site": 77,
+    "with_email": 64,
+    "with_phone": 79,
+    "with_any_contact": 81
   },
   "held_summary": {
     "held_bodies": 2,
@@ -62,13 +62,14 @@
     },
     {
       "parent": "ep-denver",
-      "current_count": 18,
-      "published_count": 18,
-      "result": "Sixteen current Metropolis of Denver parishes and two current monasteries.",
+      "current_count": 19,
+      "published_count": 19,
+      "result": "Seventeen current Metropolis of Denver parishes or missions and two current monasteries.",
       "sources": [
         "https://www.denver.goarch.org/texas-parishes",
         "https://www.denver.goarch.org/monastery-directory"
-      ]
+      ],
+      "current_roster_follow_up": "Saint Stephen in Stephenville is verified on the Metropolis clergy page and the mission's current public liturgy schedule."
     },
     {
       "parent": "antiochian-na",
@@ -530,5 +531,14 @@
         "https://orthodoxkaty.com/"
       ]
     }
-  ]
+  ],
+  "denver_metropolis_mission_review": {
+    "checked": "2026-12-16",
+    "new_id": "us-tx-goarch-stephenville-stephen",
+    "sources": [
+      "https://www.denver.goarch.org/about/parishes",
+      "https://ststephen.tx.goarch.org/schedule-2026",
+      "https://ststephen.tx.goarch.org/contact/"
+    ]
+  }
 }

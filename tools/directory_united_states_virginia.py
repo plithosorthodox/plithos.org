@@ -24,6 +24,7 @@ CANDIDATE_LEDGER = (
     ROOT / "tools" / "directory_candidates" / "united_states_virginia.json"
 )
 CHECKED = "2026-11-28"
+GOARCH_CONTACT_REVIEW_DATE = "2026-12-16"
 ASSEMBLY_ROSTER = (
     "https://www.assemblyofbishops.org/directories/parishes?city=&clergy=&"
     "parish=&searchType=parish&state=52"
@@ -361,6 +362,121 @@ ROWS = [
 ]
 
 
+
+GOARCH_PARISH_REVIEW = {'us-va-goa-dulles-holy-apostles': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                'https://nj.goarch.org/parish',
+                                                'https://www.hagoc.org/'],
+                                    'contact_sources': ['https://www.hagoc.org/',
+                                                        'https://nj.goarch.org/parish'],
+                                    'contact_checked': '2026-12-16',
+                                    'emails': ['info@hagoc.org'],
+                                    'seat': 'Chantilly',
+                                    'address': ['25350 Poland Road', 'Chantilly, VA 20152']},
+ 'us-va-goa-falls-church-saint-katherine': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                        'https://nj.goarch.org/parish',
+                                                        'https://www.saint-katherines.org/connect/contact_us'],
+                                            'contact_sources': ['https://www.saint-katherines.org/connect/contact_us',
+                                                                'https://nj.goarch.org/parish'],
+                                            'contact_checked': '2026-12-16',
+                                            'emails': ['frzissis@stkchurch.com',
+                                                       'frmichael@stkchurch.com',
+                                                       'stsangali@stkchurch.com']},
+ 'us-va-goa-fredericksburg-nativity': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                   'https://nj.goarch.org/parish',
+                                                   'https://www.nativity.va.goarch.org/ntgoc-hall-rental'],
+                                       'contact_sources': ['https://www.nativity.va.goarch.org/ntgoc-hall-rental',
+                                                           'https://nj.goarch.org/parish'],
+                                       'contact_checked': '2026-12-16',
+                                       'emails': ['office@ntgoc.org']},
+ 'us-va-goa-winchester-dormition': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                'https://nj.goarch.org/parish',
+                                                'https://dormition.va.goarch.org/contact-us'],
+                                    'contact_sources': ['https://dormition.va.goarch.org/contact-us',
+                                                        'https://nj.goarch.org/parish'],
+                                    'contact_checked': '2026-12-16',
+                                    'emails': ['office.dormition@dormitionatwinchesterva.com']},
+ 'us-va-goa-charlottesville-transfiguration': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                           'https://nj.goarch.org/parish',
+                                                           'https://www.transfiguration.va.goarch.org/contact-us'],
+                                               'contact_sources': ['https://www.transfiguration.va.goarch.org/contact-us',
+                                                                   'https://nj.goarch.org/parish'],
+                                               'contact_checked': '2026-12-16',
+                                               'emails': ['frsavvas@transfiguration.va.goarch.org']},
+ 'us-va-goa-williamsburg-saint-demetrios': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                        'https://nj.goarch.org/parish',
+                                                        'https://www.saintdemetriosgoc.org/about-us/contact-us'],
+                                            'contact_sources': ['https://www.saintdemetriosgoc.org/about-us/contact-us',
+                                                                'https://www.saintdemetriosgoc.org/whc/whc-contact',
+                                                                'https://nj.goarch.org/parish'],
+                                            'contact_checked': '2026-12-16',
+                                            'emails': ['churchoffice@saintdemetriosgoc.org',
+                                                       'frmilt@saintdemetriosgoc.org']},
+ 'us-va-goa-richmond-constantine-helen': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                      'https://nj.goarch.org/parish',
+                                                      'https://www.vagocathedral.org/our-parish/contact'],
+                                          'contact_sources': ['https://www.vagocathedral.org/our-parish/contact',
+                                                              'https://nj.goarch.org/parish'],
+                                          'contact_checked': '2026-12-16',
+                                          'emails': ['office@vagocathedral.org',
+                                                     'secretary@vagocathedral.org']},
+ 'us-va-goa-virginia-beach-saint-nicholas': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                         'https://nj.goarch.org/parish',
+                                                         'https://stnicksgoc.org/contactinformation'],
+                                             'contact_sources': ['https://stnicksgoc.org/contactinformation',
+                                                                 'https://nj.goarch.org/parish'],
+                                             'contact_checked': '2026-12-16',
+                                             'emails': ['secretary@stnicksgoc.org']},
+ 'us-va-goa-norfolk-annunciation': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                'https://nj.goarch.org/parish',
+                                                'https://www.annunciationva.org/new-page-1'],
+                                    'contact_sources': ['https://www.annunciationva.org/new-page-1',
+                                                        'https://ec-patr.org/entities/iera-mitropoli-neas-ierseis/',
+                                                        'https://nj.goarch.org/parish'],
+                                    'contact_checked': '2026-12-16',
+                                    'emails': ['officeadmin@annunciationva.org']},
+ 'us-va-goa-newport-news-constantine-helen': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                          'https://nj.goarch.org/parish',
+                                                          'https://www.schgochurch.va.goarch.org/contact/'],
+                                              'contact_sources': ['https://www.schgochurch.va.goarch.org/contact/',
+                                                                  'https://ec-patr.org/entities/iera-mitropoli-neas-ierseis/',
+                                                                  'https://nj.goarch.org/parish'],
+                                              'contact_checked': '2026-12-16',
+                                              'emails': ['office@schgochurch.va.goarch.org']},
+ 'us-va-goa-hopewell-saint-elpis': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                'https://nj.goarch.org/parish',
+                                                'https://stelpis.va.goarch.org/info/'],
+                                    'contact_sources': ['https://stelpis.va.goarch.org/info/',
+                                                        'https://nj.goarch.org/parish'],
+                                    'contact_checked': '2026-12-16',
+                                    'emails': ['St.ElpisGOC@gmail.com']},
+ 'us-va-goa-roanoke-holy-trinity': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                'https://nj.goarch.org/parish',
+                                                'https://www.holytrinityroanoke.com/contact-us/'],
+                                    'contact_sources': ['https://www.holytrinityroanoke.com/contact-us/',
+                                                        'https://nj.goarch.org/parish'],
+                                    'contact_checked': '2026-12-16',
+                                    'emails': ['parishadmin@holytrinityroanoke.com']},
+ 'us-va-goa-lynchburg-saint-george': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                  'https://nj.goarch.org/parish',
+                                                  'https://www.orthodoxlynchburg.org/'],
+                                      'contact_sources': ['https://www.orthodoxlynchburg.org/',
+                                                          'https://ec-patr.org/entities/iera-mitropoli-neas-ierseis/',
+                                                          'https://nj.goarch.org/parish'],
+                                      'contact_checked': '2026-12-16',
+                                      'emails': ['stgeorgelyn@mail.goarch.org'],
+                                      'site': 'https://www.orthodoxlynchburg.org/'},
+ 'us-va-goa-danville-saint-peter': {'sources': ['https://parishdirectory.goarch.org/displayparishes.php?city=&clergy=&metropolis=-1&parish=&searchType=parish&state=52',
+                                                'https://nj.goarch.org/parish',
+                                                'https://www.stpeter.va.goarch.org/contact-us'],
+                                    'contact_sources': ['https://www.stpeter.va.goarch.org/contact-us',
+                                                        'https://nj.goarch.org/parish'],
+                                    'contact_checked': '2026-12-16',
+                                    'emails': ['saintpetersorthodox@gmail.com'],
+                                    'phones': ['(434) 421-1105']}}
+for _row in ROWS:
+    _row.update(GOARCH_PARISH_REVIEW.get(_row["id"], {}))
+
+
 ENGLISH_NAMES = {row["id"]: row["name"] for row in ROWS}
 ENGLISH_SEATS = {row["seat"]: row["seat"] for row in ROWS}
 
@@ -389,7 +505,7 @@ def clean(source):
         contact_sources = row.get("contact_sources") or []
         if not contact_sources or len(contact_sources) > 3:
             raise ValueError("%s lacks bounded contact sources" % row.get("id"))
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") not in {CHECKED, GOARCH_CONTACT_REVIEW_DATE}:
             raise ValueError("%s has an undated contact" % row.get("id"))
     if any(field in row for field in ("clergy", "bishop", "rector", "pastor")):
         raise ValueError("%s carries current personnel" % row.get("id"))

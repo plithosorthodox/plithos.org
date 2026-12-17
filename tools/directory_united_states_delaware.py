@@ -24,6 +24,7 @@ CANDIDATE_LEDGER = (
     ROOT / "tools" / "directory_candidates" / "united_states_delaware.json"
 )
 CHECKED = "2026-11-28"
+GOARCH_REVIEW_DATE = "2026-12-16"
 EXPECTED_TOTAL = 5
 EXPECTED_COUNTS = {
     "oca-eastern-pa": 1,
@@ -222,6 +223,16 @@ def identity_key(row):
     return normalized(row.get("name")), normalized(address)
 
 
+GOARCH_PARISH_REVIEW = {'us-de-goa-wilmington-holy-trinity': {'emails': ['office@holytrinitywilmington.org',
+                                                  'frchristoforosoikon@gmail.com'],
+                                       'contact_sources': ['https://holytrinitywilmington.org/wp-content/uploads/2025/12/March-2026.pdf#page=2',
+                                                           'https://holytrinitywilmington.org/',
+                                                           'https://nj.goarch.org/parish'],
+                                       'contact_checked': '2026-12-16'}}
+for _row in ROWS:
+    _row.update(GOARCH_PARISH_REVIEW.get(_row["id"], {}))
+
+
 def clean(source):
     """Validate and copy one publication row."""
     row = {
@@ -257,7 +268,7 @@ def clean(source):
             raise ValueError("%s lacks bounded contact sources" % row.get("id"))
         if not all(url.startswith("https://") for url in contact_sources):
             raise ValueError("%s carries a non-HTTPS contact source" % row.get("id"))
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
             raise ValueError("%s has an undated contact" % row.get("id"))
     elif row.get("contact_sources") or row.get("contact_checked"):
         raise ValueError("%s has contact metadata without a contact" % row.get("id"))

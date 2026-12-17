@@ -195,5 +195,18 @@
         "https://www.oca.org/directories/na-churches"
       ]
     }
-  ]
+  ],
+  "current_greek_orthodox_parish_review": {
+    "source": "https://www.pittsburgh.goarch.org/communities",
+    "official_listed": 6,
+    "published_matches": 6,
+    "notes": [
+      "Saint Spyridon's own page distinguishes the worship ZIP code 26301 from the post-office box ZIP code 26302. Weirton publishes a dedicated institutional office address."
+    ],
+    "checked": "2026-12-16",
+    "updated": [
+      "us-wv-goa-clarksburg-saint-spyridon",
+      "us-wv-goa-weirton-all-saints"
+    ]
+  }
 }

@@ -31,12 +31,13 @@ PENNSYLVANIA_DATA = (
 )
 WEST_VIRGINIA_MODULE = ROOT / "tools" / "directory_united_states.py"
 CHECKED = "2026-11-28"
-EXPECTED_TOTAL = 36
+GOARCH_REVIEW_DATE = "2026-12-16"
+EXPECTED_TOTAL = 39
 
 EXPECTED_COUNTS = {
     "oca-washington": 6,
     "oca-romanian": 1,
-    "ep-new-jersey": 10,
+    "ep-new-jersey": 13,
     "antiochian-na": 7,
     "serbian-eastern": 1,
     "ru-eastern-america-rocor": 3,
@@ -50,7 +51,8 @@ EXPECTED_RANK_COUNTS = {
     "Parish": 2,
     "Cathedral": 2,
     "Mission": 3,
-    "Chapel": 1,
+    "Chapel": 3,
+    "Cemetery Chapel": 1,
 }
 
 REQUIRED_AUDIT_PARENTS = {
@@ -145,7 +147,7 @@ def clean(row):
         if not all(url.startswith("https://") for url in contact_sources):
             raise ValueError("%s carries a non-HTTPS contact source" %
                              out.get("id"))
-        if out.get("contact_checked") != CHECKED:
+        if out.get("contact_checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
             raise ValueError("%s has an undated contact" % out.get("id"))
     elif out.get("contact_sources") or out.get("contact_checked"):
         raise ValueError("%s has contact metadata without a contact" %
@@ -256,7 +258,7 @@ def check_ledger():
     if not REQUIRED_AUDIT_PARENTS.issubset(audited):
         raise ValueError("Maryland jurisdiction audit is incomplete")
     current_counts = {
-        entry.get("parent"): entry.get("current_count")
+        entry.get("parent"): entry.get("published_count", entry.get("current_count"))
         for entry in audits
     }
     for parent, expected_count in EXPECTED_COUNTS.items():
@@ -326,13 +328,14 @@ def build():
     all_ranks = Counter()
     for root_parent, source_rows in source_groups.items():
         rows = []
+        branch_ids = {root_parent}
         for source in source_rows:
             row = clean(source)
             row_id = row.get("id")
             if (not row_id or row_id in all_ids or row_id in prior_ids or
                     not re.fullmatch(r"us-md-[a-z0-9-]+", row_id)):
                 raise ValueError("duplicate or invalid id: %s" % row_id)
-            if row.get("parent") != root_parent:
+            if row.get("parent") not in branch_ids:
                 raise ValueError("%s is grouped under the wrong parent" %
                                  row_id)
             if row.get("country") != "US":
@@ -355,6 +358,7 @@ def build():
                     "%s duplicates a published or completed state body" %
                     row_id)
             all_ids.add(row_id)
+            branch_ids.add(row_id)
             all_keys.add(key)
             all_ranks[row["rank"]] += 1
             rows.append(row)

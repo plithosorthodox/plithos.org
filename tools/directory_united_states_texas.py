@@ -28,11 +28,12 @@ CANDIDATE_LEDGER = (
     ROOT / "tools" / "directory_candidates" / "united_states_texas.json"
 )
 CHECKED = "2026-11-28"
-EXPECTED_TOTAL = 82
+GOARCH_REVIEW_DATE = "2026-12-16"
+EXPECTED_TOTAL = 83
 EXPECTED_COUNTS = {
     "oca-south": 19,
     "oca-romanian": 3,
-    "ep-denver": 18,
+    "ep-denver": 19,
     "antiochian-na": 22,
     "ru-mid-america-rocor": 11,
     "serbian-midwestern": 5,
@@ -40,14 +41,14 @@ EXPECTED_COUNTS = {
     "ukraine-ocu": 1,
 }
 EXPECTED_RANK_COUNTS = {
-    "Church": 55, "Mission": 21, "Monastery": 3,
+    "Church": 55, "Mission": 22, "Monastery": 3,
     "Cathedral": 2, "Chapel": 1,
 }
 EXPECTED_CONTACT_COUNTS = {
-    "with_body_site": 76,
-    "with_email": 63,
-    "with_phone": 78,
-    "with_any_contact": 80,
+    "with_body_site": 77,
+    "with_email": 64,
+    "with_phone": 79,
+    "with_any_contact": 81,
 }
 FORBIDDEN_PUNCTUATION = "\u2013\u2014\u2018\u2019\u201c\u201d"
 
@@ -137,7 +138,7 @@ def clean(source):
     row_id = row.get("id") or "unnamed row"
     row["sources"] = validate_sources(row, row_id)
     row["cite"] = list(row["sources"])
-    if row.get("checked") != CHECKED:
+    if row.get("checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
         raise ValueError("%s has a stale source check" % row_id)
     site = row.get("site")
     if site and not site.startswith("https://"):
@@ -158,7 +159,7 @@ def clean(source):
                 isinstance(url, str) and url.startswith("https://")
                 for url in contact_sources):
             raise ValueError("%s lacks bounded HTTPS contact sources" % row_id)
-        if row.get("contact_checked") != CHECKED:
+        if row.get("contact_checked") not in {CHECKED, GOARCH_REVIEW_DATE}:
             raise ValueError("%s has an undated contact" % row_id)
     elif row.get("contact_sources") or row.get("contact_checked"):
         raise ValueError("%s has contact metadata without a contact" % row_id)
@@ -432,7 +433,7 @@ def main():
                 result["with_phone"])
         )
         print(
-            "Texas state total: 82 current bodies; 2 held historical or "
+            f"Texas state total: {EXPECTED_TOTAL} current bodies; 2 held historical or "
             "ambiguous bodies; 1 canonical-scope exclusion"
         )
         if args.check_live:
