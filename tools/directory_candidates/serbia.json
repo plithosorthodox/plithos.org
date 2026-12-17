@@ -7,7 +7,7 @@
   "method": "Current official Serbian Church, diocesan, deanery, parish, monastery, foreign-community, and resident metochion rosters establish the published rows. Search engines and maps were used only to discover first-party sources. Only bodies named by a current official source were published. Count-only, inaccessible, dead-link, cross-border, historical, destroyed, duplicate, noncanonical, and insufficiently identified bodies remain here. Overlapping canonical jurisdictions are preserved neutrally.",
   "published_summary": {
     "sr-backa": 325,
-    "sr-banat": 9,
+    "sr-banat": 67,
     "sr-milesevo": 87,
     "sr-nis": 604,
     "sr-raska-prizren": 67,
@@ -18,7 +18,7 @@
     "sr-zica": 382,
     "ro-dacia-felix": 3,
     "russia-direct": 3,
-    "total": 1753
+    "total": 1811
   },
   "candidates": [
     {
@@ -616,6 +616,90 @@
           "name": "Detelinara and Sajlovo church email addresses",
           "reason": "The public Detelinara mailbox contains a mixed-script domain and the Sajlovo printed mailbox is missing its suffix. No corrected form is inferred.",
           "source": "https://eparhijabacka.info/crkvena-opstina-novi-sad/"
+        }
+      ]
+    },
+    "banat_opovo_deanery_current_roster": {
+      "v": 1,
+      "country": "RS",
+      "checked": "2026-12-16",
+      "scope": "Opovo deanery official church-community roster and physically verified worship sites",
+      "shard_counts": {
+        "sr-banat": {
+          "before": 9,
+          "after": 43
+        }
+      },
+      "coverage": {
+        "deaneries": 1,
+        "communities": 8,
+        "numbered_parishes": 15,
+        "churches": 8,
+        "chapels": 2,
+        "official_phones": 1
+      },
+      "reason": "The deanery roster names all eight communities, including the two separate Borča entities. Detailed profiles identify 15 numbered parishes and three standalone communities with one parish office each. The two Borča groups have seven individually named parish assignments in the detailed page, despite a higher number in the deanery overview. Saint Paraskeva on Ovčanski put belongs to Ovča parish even though the worship building is approached from Borča. Baranda’s current Marina chapel and the Glogonjski Rit chapel are fixed sites with recurring Orthodox worship.",
+      "held": [
+        {
+          "name": "Unresolved additional Borča parish numbers",
+          "reason": "The overview says nine, but the detailed lists are explicit for three Saint Nicholas and four Ascension parishes. A priest named separately is not assigned an ordinal in that profile. No missing parishes are inferred.",
+          "source": "https://www.eparhijabanatska.rs/parohije/opovsko-namesnistvo/borca/"
+        },
+        {
+          "name": "New Saint Basil of Ostrog Church in Pretok, Borča",
+          "reason": "Only foundation or proposal evidence verified, and the public account identifies its incumbent as the Ovča parish rector. A current open church row is not added.",
+          "source": "https://www.novosti.rs/c/beograd/vesti/1250565/borca-dobija-trecu-crkvu-izliven-temelj-hram-svetog-vasilija-ostroskog-naselju-pretok"
+        },
+        {
+          "name": "Baranda former Dormition holy spring toward Debeljača",
+          "reason": "The diocesan text states this former site was destroyed when a pond was constructed; the current Marina holy spring is the distinct surviving one.",
+          "source": "https://www.eparhijabanatska.rs/parohije/opovsko-namesnistvo/baranda/"
+        },
+        {
+          "name": "Ascension Church Borča telephone and email",
+          "reason": "The historical Church directory prints an office telephone and an older mailing account. No current first-party or civic source confirmed those routes; its exact published address was nevertheless verified.",
+          "source": "https://www.scribd.com/document/588634578/%D0%A8%D0%95%D0%9C%D0%90%D0%A2%D0%98%D0%97%D0%90%D0%9C-%D0%A1%D0%9F%D0%A6-2019"
+        }
+      ]
+    },
+    "banat_kovin_deanery_current_roster": {
+      "v": 1,
+      "country": "RS",
+      "checked": "2026-12-16",
+      "scope": "Kovin deanery Serbian Orthodox church communities and locally documented worship venues",
+      "shard_counts": {
+        "sr-banat": {
+          "before": 43,
+          "after": 67
+        }
+      },
+      "coverage": {
+        "ranks": {
+          "Deanery": 1,
+          "Church Community": 9,
+          "Church": 9,
+          "Parish": 4,
+          "Chapel": 1
+        },
+        "official_phones": 0,
+        "official_emails": 0
+      },
+      "reason": "The official Kovin deanery roster names nine church communities including two distinct communities in Kovin. Bavanište and Holy Archangels each name two numbered parish assignments. Current municipal listings verify actual worship at both Kovin churches, including Saint Stephen of Dečani despite the outdated construction subtitle in its diocesan profile. The Bavanište holy spring site belongs to the existing monastery and is not duplicated. Church addresses are from their own diocesan profiles, with the village spelling Pločica independently confirmed by Serbia Post.",
+      "held": [
+        {
+          "name": "Ostrovo Saint George Church exact street address",
+          "reason": "The diocesan Ostrovo article repeats the Mramorak church’s street and number while identifying the church in Ostrovo. Hold street address without a second source.",
+          "source": "https://www.eparhijabanatska.rs/parohije/kovinsko-namesnistvo/ostrovo/"
+        },
+        {
+          "name": "Saint Procopius Holy Spring Chapel in Kovin",
+          "reason": "The diocese mentions the chapel but does not identify an exact location or date of recent service. Further checking is pending.",
+          "source": "https://www.eparhijabanatska.rs/parohije/kovinsko-namesnistvo/kovin/"
+        },
+        {
+          "name": "Current direct church contact routes",
+          "reason": "The profiles publish the diocesan headquarters contact in their shared footer. No direct church or parish phone or email was independently verified for this group.",
+          "source": "https://www.eparhijabanatska.rs/parohije/kovinsko-namesnistvo/"
         }
       ]
     }

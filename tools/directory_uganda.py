@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Current officially named Eastern Orthodox bodies in Uganda.
 
-The Alexandrian rows cover the Diocese of Mbarara and nineteen worship bodies
+The Alexandrian rows cover the Diocese of Mbarara and twenty-four worship bodies
 in four dioceses. The Russian records include three Moscow Exarchate
 deaneries, sixteen individually reconciled parishes or mission bodies, and
 three separately documented church construction sites. The live Moscow
@@ -308,6 +308,19 @@ ROWS = {
                      'https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=8',
                      'https://www.education.go.ug/wp-content/uploads/2019/07/P7-GUIDE.pdf#page=39'],
          'checked': '2026-12-16'},
+        {'id': 'ug-ax-nsinze-saint-spyridon',
+         'parent': 'ax-jinja',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Saint Spyridon Orthodox Church in Nsinze',
+         'local': 'Saint Spyridon Orthodox Church in Nsinze',
+         'seat': 'Nsinze',
+         'country': 'UG',
+         'address': ['Nsinze, Namutumba District, Uganda'],
+         'sources': ['https://ampelonas-trygetes.blogspot.com/2024/01/blog-post_34.html?m=0',
+                     'https://www.youtube.com/watch?v=Dl35DjZpsoQ',
+                     'https://apostoliki-diakonia.gr/wp-content/data/mission/issues/160.PDF#page=17'],
+         'checked': '2026-12-16'},
     ],
     "ax-kampala": [
         row(
@@ -411,6 +424,58 @@ ROWS = {
          'sources': ['https://www.youtube.com/watch?v=MnOVAaZcTmI',
                      'https://cmis.parliament.go.ug/cmis/views/dccb9467-69f8-48b8-8b94-6769f848b8ce%253B1.0#page=12',
                      'https://globalchurchmaps.com/church/aghia-sophia-orthodox-church-lubya-holy-metropolis-of-kampala-ov30e65c63'],
+         'checked': '2026-12-16'},
+        {'id': 'ug-ax-bwetyaba-all-saints-monastery',
+         'parent': 'ax-kampala',
+         'kind': 'monastery',
+         'rank': 'Monastery',
+         'name': 'All Saints Orthodox Monastery in Bwetyaba',
+         'local': 'All Saints Orthodox Monastery in Bwetyaba',
+         'seat': 'Bwetyaba',
+         'country': 'UG',
+         'address': ['Bwetyaba, Makulubita, Luweero District, Uganda'],
+         'sources': ['https://orthodoxmission.org.gr/2025/04/all-saints-a-monastery-in-kampala/',
+                     'https://roarch.org.uk/the-monastery-and-orphanage-of-all-saints-in-uganda/',
+                     'https://www.newvision.co.ug/category/amawulire/ssaabasumba-muzeeyi-etemye-evvuunike-lyekigo-BUK_156104_082026'],
+         'checked': '2026-12-16'},
+        {'id': 'ug-ax-bwetyaba-saint-demetrios',
+         'parent': 'ax-kampala',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Saint Demetrios Orthodox Church in Bwetyaba',
+         'local': 'Saint Demetrios Orthodox Church in Bwetyaba',
+         'seat': 'Bwetyaba',
+         'country': 'UG',
+         'address': ['Ndejje University Road, Bwetyaba, Makulubita, Luweero District, Uganda'],
+         'sources': ['https://orthodoxmission.org.gr/2025/04/all-saints-a-monastery-in-kampala/',
+                     'https://www.newvision.co.ug/category/amawulire/ssaabasumba-muzeeyi-etemye-evvuunike-lyekigo-BUK_156104_082026',
+                     'https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=130'],
+         'checked': '2026-12-16'},
+        {'id': 'ug-ax-luguzi-saint-spyridon',
+         'parent': 'ax-kampala',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Saint Spyridon Orthodox Church in Luguzi',
+         'local': 'Saint Spyridon Orthodox Church in Luguzi',
+         'seat': 'Luguzi',
+         'country': 'UG',
+         'address': ['Luguzi, Namayumba, Wakiso District, Uganda'],
+         'sources': ['https://ekdoseisxrysopigi.blogspot.com/2025/12/2025_29.html?m=0',
+                     'https://ekdoseisxrysopigi.blogspot.com/2026/05/blog-post_22.html',
+                     'https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=93'],
+         'checked': '2026-12-16'},
+        {'id': 'ug-ax-wakiso-panagia-pammakaristos',
+         'parent': 'ax-kampala',
+         'kind': 'parish',
+         'rank': 'Parish',
+         'name': 'Panagia Pammakaristos Orthodox Church in Wakiso',
+         'local': 'Panagia Pammakaristos Orthodox Church in Wakiso',
+         'seat': 'Mpunga, Wakiso',
+         'country': 'UG',
+         'address': ['Mpunga, Wakiso Town Council, Uganda'],
+         'sources': ['https://ampelonas-trygetes.blogspot.com/2023/08/blog-post_24.html?m=0',
+                     'https://agapisheria.org/en/what-we-do/',
+                     'https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=92'],
          'checked': '2026-12-16'},
     ],
     "ru-south-africa": [
@@ -648,15 +713,57 @@ FOLLOWUP_UPDATES = {'ax-mbarara': {'local': 'ΙΕΡΑ ΕΠΙΣΚΟΠΗ ΜΠΑΡ�
 for branch in ("alexandria", "ax-kampala"):
     ROWS[branch][0].update(FOLLOWUP_UPDATES[ROWS[branch][0]["id"]])
 
+CONTACT_UPDATES = {'ug-ru-central-deanery': {'emails': ['ssebirandathomas80@gmail.com'],
+                           'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/',
+                                               'https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/'],
+                           'contact_checked': '2026-12-16'},
+ 'ug-ru-eastern-deanery': {'emails': ['fathersilouanbrown@gmail.com'],
+                           'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/',
+                                               'https://exarchate-africa.ru/novosti/shestnadczat-chelovek-v-g-kiboga-uganda-proshli-chin-oglasheniya/'],
+                           'contact_checked': '2026-12-16'},
+ 'ug-ru-northern-deanery': {'emails': ['ojokbenjamin704@gmail.com'],
+                            'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/',
+                                                'https://exarchate-africa.ru/novosti/sostoyalos-sobranie-blagochinnyh-czerkovnyh-okrugov-ugandy/'],
+                            'contact_checked': '2026-12-16'},
+ 'ug-ru-nkokonjeru-alexis-moscow': {'emails': ['ssebirandathomas80@gmail.com'],
+                                    'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/',
+                                                        'https://exarchate-africa.ru/novosti/v-nedelyu-26-yu-po-pyatidesyatnicze-mitropolit-konstantin-sovershil-liturgiyu-na-prihode-svyatitelya-aleksiya-v-ugande/'],
+                                    'contact_checked': '2026-12-16',
+                                    'address': ['Nkokonjeru, Uganda']},
+ 'ug-ru-kiboga-john-shanghai-center': {'emails': ['fathersilouanbrown@gmail.com'],
+                                       'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/',
+                                                           'https://exarchate-africa.ru/novosti/shestnadczat-chelovek-v-g-kiboga-uganda-proshli-chin-oglasheniya/'],
+                                       'contact_checked': '2026-12-16',
+                                       'address': ['Kiboga, Uganda']},
+ 'ug-ru-gulu-archangel-michael': {'emails': ['ojokbenjamin704@gmail.com'],
+                                  'contact_sources': ['https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/',
+                                                      'https://exarchate-africa.ru/novosti/sostoyalos-sobranie-blagochinnyh-czerkovnyh-okrugov-ugandy/'],
+                                  'contact_checked': '2026-12-16',
+                                  'address': ['Obwola, Lapainat West, Omoro District, Uganda'],
+                                  'sources': ['https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/',
+                                              'https://exarchate-africa.ru/novosti/sostoyalos-sobranie-blagochinnyh-czerkovnyh-okrugov-ugandy/',
+                                              'https://koross.ac.ug/contact/'],
+                                  'checked': '2026-12-16'},
+ 'ug-rocor-bukasa-annunciation': {'address': ['Bukasa Island, Ssese Islands, Kalangala '
+                                              'District, Uganda'],
+                                  'phones': ['+256 772 686772'],
+                                  'languages': ['Luganda', 'English', 'Greek'],
+                                  'contact_sources': ['https://directory.synod.com/listing/260/holy-annunciation-church-of-bukasa-island/'],
+                                  'contact_checked': '2026-12-16',
+                                  'checked': '2026-12-16'}}
+for branch in ("ru-south-africa", "ru-great-britain-and-western-europe-rocor"):
+    for source_row in ROWS[branch]:
+        source_row.update(CONTACT_UPDATES.get(source_row["id"], {}))
+
 EXPECTED = {
     "alexandria": 2,
     "ax-gulu": 3,
-    "ax-jinja": 7,
-    "ax-kampala": 8,
+    "ax-jinja": 8,
+    "ax-kampala": 12,
     "ru-south-africa": 20,
     "ru-great-britain-and-western-europe-rocor": 2,
 }
-EXPECTED_TOTAL = 42
+EXPECTED_TOTAL = 47
 EXPECTED_RUSSIAN_NAMED_BODIES = 16
 EXPECTED_RUSSIAN_DEANERIES = 3
 EXPECTED_CONSTRUCTION_SITES = 3
@@ -770,7 +877,7 @@ def build():
         if branch == "alexandria" or branch.startswith("ax-")
         for item in rows
     )
-    if alexandrian_worship != 19:
+    if alexandrian_worship != 24:
         raise ValueError("Uganda Alexandrian worship body total is out of sync")
     if set(ENGLISH_NAMES) != all_seen - set(ROWS):
         raise ValueError("Uganda English name map is out of sync")
@@ -784,7 +891,7 @@ def validate_candidate_ledger():
     if ledger.get("checked") != CHECKED:
         raise ValueError("Uganda candidate ledger check date is out of sync")
     summary = ledger.get("published_summary") or {}
-    if summary.get("alexandrian_named_worship_bodies") != 19:
+    if summary.get("alexandrian_named_worship_bodies") != 24:
         raise ValueError("Uganda ledger Alexandrian body total is out of sync")
     if summary.get("total") != EXPECTED_TOTAL:
         raise ValueError("Uganda candidate ledger total is out of sync")
@@ -831,7 +938,7 @@ def main():
                          sort_keys=True))
     else:
         print(
-            "Uganda: 42 current named bodies across Alexandrian, "
+            "Uganda: 47 current named bodies across Alexandrian, "
             "Moscow Exarchate, and ROCOR structures"
         )
     return 0

@@ -5,19 +5,19 @@
   "method": "Current official patriarchal, diocesan, exarchate, ROCOR, and Uganda Orthodox Church records were reconciled body by body. Search engines, maps, independent church news, missionary organizations, and general directories were used only to discover possible bodies and coverage gaps. The Alexandrian, Moscow Exarchate, and ROCOR structures are preserved without deciding their competing territorial claims. Count-only, unnamed, older-only, conflicting, inaccessible, and affiliation-unclear identities remain unpublished.",
   "published_summary": {
     "alexandria": 2,
-    "ax-kampala": 8,
+    "ax-kampala": 12,
     "ru-south-africa": 20,
     "ru-great-britain-and-western-europe-rocor": 2,
     "alexandrian_new_administrative_bodies": 1,
-    "alexandrian_named_worship_bodies": 19,
+    "alexandrian_named_worship_bodies": 24,
     "russian_named_deaneries": 3,
     "russian_named_parishes_and_missions": 16,
     "churches_under_construction": 3,
     "russian_roster_parishes": 26,
     "russian_aggregate_only_remainder": 10,
-    "total": 42,
+    "total": 47,
     "ax-gulu": 3,
-    "ax-jinja": 7
+    "ax-jinja": 8
   },
   "candidates": [
     {
@@ -439,6 +439,101 @@
           "https://www.gofundme.com/f/help-rays-of-grace-children",
           "https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=8",
           "https://www.diakonima.gr/pdf.php?id=468787#page=1"
+        ]
+      }
+    ]
+  },
+  "kampala_jinja_parish_and_monastery_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "notes": [
+      {
+        "issue": "Independent monastery and parish bodies in Bwetyaba",
+        "result": "The All Saints monastery elder's first-hand account confirms the monastery's Kampala parent and explains that the community worships in a Saint Demetrios church distinct from the monastery. An official Romanian visitor report confirms regular worship and April 2026 monastery status. Local Luganda coverage gives Bwetyaba in Makulubita and records the Metropolitan launching separate new building projects for both already existing institutions. The Kampala church's own register gives the Saint Demetrios visitor road. School and orphanage accounts are not individual places of worship or institutional parish contacts.",
+        "sources": [
+          "https://orthodoxmission.org.gr/2025/04/all-saints-a-monastery-in-kampala/",
+          "https://roarch.org.uk/the-monastery-and-orphanage-of-all-saints-in-uganda/",
+          "https://www.newvision.co.ug/category/amawulire/ssaabasumba-muzeeyi-etemye-evvuunike-lyekigo-BUK_156104_082026"
+        ]
+      },
+      {
+        "issue": "Two distinct Saint Spyridon parishes",
+        "result": "The active Luguzi church is in Kampala Metropolis, and first-party sponsoring Orthodox monastery publications attest Christmas 2025 worship and activity in May 2026. The church's historical register gives Namayumba in Wakiso. Saint Spyridon Church in Nsinze belongs to the separate Diocese of Jinja, verified after the earlier Gulu and Eastern Uganda division by signed diocesan worship reporting. The November 2025 upload on the current diocesan channel corroborates current Orthodox activity in Nsinze. Omit the Cathedral rank found only in a discovery directory.",
+        "sources": [
+          "https://ekdoseisxrysopigi.blogspot.com/2026/05/blog-post_22.html",
+          "https://ampelonas-trygetes.blogspot.com/2024/01/blog-post_34.html?m=0",
+          "https://www.youtube.com/watch?v=Dl35DjZpsoQ"
+        ]
+      },
+      {
+        "issue": "Pammakaristos worship venue, Wakiso",
+        "result": "The Kampala Metropolis's own patronal liturgy release provides the active parish's canonical affiliation and exact Mpunga, Wakiso Town Council locality, with no announced venue transfer. The partner's current published project page identifies the same parish and its school campus. No school contacts or unreliable directory phone carried to the parish.",
+        "sources": [
+          "https://ampelonas-trygetes.blogspot.com/2023/08/blog-post_24.html?m=0",
+          "https://agapisheria.org/en/what-we-do/",
+          "https://porefthentes.gr/_w/wp-content/uploads/2015/07/ORTHODOX-CHURCH-UGANDA.pdf#page=92"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "candidate_id": "ug-ax-bousougiou-panagia-chrysopigi",
+        "parent": "ax-kampala",
+        "country": "UG",
+        "name": "Panagia Chrysopigi Orthodox Parish in Bousougiou",
+        "status": "hold for local romanization and exact visitor location",
+        "reason": "A first-party sponsoring monastery confirms the named worshipping parish in the village it spells Μπουσούγκιου, about 30 minutes from its continuing Luguzi sister parish. The October 2025 Divine Liturgy, January 2026 Theophany liturgy and baptisms, and May 2026 visit establish recurring worship and exact institution. The village's Latin spelling could not be confirmed; do not substitute a similarly sounding Kakiri or Mityana area without a source linking the two names.",
+        "sources": [
+          "https://ekdoseisxrysopigi.blogspot.com/2025/10/blog-post_61.html?m=0",
+          "https://ekdoseisxrysopigi.blogspot.com/2026/01/2026_13.html",
+          "https://ekdoseisxrysopigi.blogspot.com/2026/05/blog-post_22.html"
+        ]
+      }
+    ]
+  },
+  "russian_contact_followup": {
+    "v": 1,
+    "checked": "2026-12-16",
+    "notes": [
+      {
+        "issue": "Three role emails verified in both the live English and Russian rosters",
+        "result": "The live Moscow Patriarchate's Southern Africa Diocese public roster prints role emails for the Central, Eastern and Northern deaneries in the same contact entries as the individual Saint Alexis parish, Saint John mission center and Archangel Michael parish. Assign these public endpoints to both associated bodies. Preserve subordination and retain the current worship-source Nkokonjeru locality for Alexis and its same public clergy email, given the roster's older or unclear Mayirikiti place name. No deanery institutional address is inferred from a church used by the deanery.",
+        "sources": [
+          "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+          "https://exarchate-africa.ru/dioceses_cat/yuzhno-afrikanskaya-eparhiya/",
+          "https://exarchate-africa.ru/novosti/v-nedelyu-26-yu-po-pyatidesyatnicze-mitropolit-konstantin-sovershil-liturgiyu-na-prihode-svyatitelya-aleksiya-v-ugande/"
+        ]
+      },
+      {
+        "issue": "Archangel Michael exact visitor locality confirmed",
+        "result": "The church's current first-party roster gives Obwolo in Omoro District, while its inaugural report renders the same place Obvola and the locally used English spelling is Obwola. Current local school address and historic Electoral Commission register tie Obwola to Lapainat West in Omoro. Preserve the stable Gulu id/title and add the specific locality. No road or phone inferred from a nearby school.",
+        "sources": [
+          "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/",
+          "https://koross.ac.ug/contact/",
+          "https://orthomission.ru/missiya/afrika/1247-sostoyalas-pervaya-bozhestvennaya-liturgiya-na-antiminse-afrikanskogo-ekzarkhata-rpts-v-ugande"
+        ]
+      },
+      {
+        "issue": "ROCOR Bukasa phone and service languages",
+        "result": "The official ROCOR parish directory prints the parish's public telephone, physical address and liturgical languages. Normalize telephone grouping without changing digits. Do not copy the directory's incomplete mailing place or use the mission support organization's site as the parish domain. Only the worship parish gets contacts, while the construction remains separate.",
+        "sources": [
+          "https://directory.synod.com/listing/260/holy-annunciation-church-of-bukasa-island/",
+          "https://www.orthodoxafrica.org/annunciation-orthodox-church"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "candidate_id": "ug-ru-western-apostle-andrew",
+        "parent": "ru-south-africa",
+        "country": "UG",
+        "name": "Apostle Andrew Orthodox Parish in Western Uganda",
+        "status": "hold exact worship locality and competent deanery",
+        "reason": "The Russian Patriarchal Exarchate names the current rector and parish dedication following the 2026 ordination. 'Western Region' identifies civil geography without an exact locality or current deanery. Other regional official articles do not name these facts. Pending more specific confirmation, do not attach the parish to one of the three deaneries by inference.",
+        "sources": [
+          "https://exarchate-africa.ru/novosti/proshel-ocherednoj-kurs-podgotovki-svyashhennosluzhitelej-patriarshego-ekzarhata-afriki/",
+          "https://exarchate-africa.ru/novosti/okazana-podderzhka-shkolnikam-na-zapade-ugandy/",
+          "https://exarchate-africa.ru/en/dioceses_cat/south-african-diocese/"
         ]
       }
     ]

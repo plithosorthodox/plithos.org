@@ -141,6 +141,38 @@ NAIROBI_ROWS = [
         "https://stsanargyroike.org/",
         ["Our parish was founded in 1953."],
     ),
+    dict(body(
+        "ke-ax-dagoretti-corner-saints-nektarios-irene",
+        "ax-nairobi",
+        "Saints Nektarios and Irene Orthodox Church",
+        "Saints Nektarios and Irene Orthodox Church",
+        "Dagoretti Corner, Nairobi",
+        "Parish",
+        [
+            "https://orthodoxmission.org.gr/2026/12/i-orthodoxia-in-western-kenya/",
+            "https://orthodox-world.org/en/i/27206/kenya/nairobi-area/nairobi/church/sts.-nectarios-and-irene-orthodox-church",
+        ],
+        ["Dagoretti Corner", "Nairobi, Kenya"],
+    ), checked="2026-12-16"),
+]
+
+KISUMU_ROWS = [
+    dict(body(
+        "ke-ax-gimengwa-saint-andrew",
+        "ax-kisumu",
+        "Saint Andrew the Apostle Orthodox Church",
+        "Saint Andrew the Apostle Orthodox Church",
+        "Gimengwa",
+        "Parish",
+        [
+            "https://www.patriarchateofalexandria.com/"
+            "o-patriarchis-alexandreias-enthronise-ton-neon-eparchioycho-"
+            "episkopo-kisouXou-kai-dytikis-kenyas/",
+            "https://orthochristian.com/117751.html",
+            "https://www.youtube.com/watch?v=STC-pL2CQ9A",
+        ],
+        ["Gimengwa", "Vihiga County, Kenya"],
+    ), checked="2026-12-16"),
 ]
 
 
@@ -715,19 +747,19 @@ for ru_row in RU_ROWS:
 
 ROWS = {
     "ax-nairobi": NAIROBI_ROWS,
-    "ax-kisumu": [],
+    "ax-kisumu": KISUMU_ROWS,
     "ax-nieri": [],
     "ax-eldoret": eldoret_rows(),
     "ru-south-africa": RU_ROWS,
 }
 EXPECTED = {
-    "ax-nairobi": 1,
-    "ax-kisumu": 0,
+    "ax-nairobi": 2,
+    "ax-kisumu": 1,
     "ax-nieri": 0,
     "ax-eldoret": 64,
     "ru-south-africa": 80,
 }
-EXPECTED_TOTAL = 145
+EXPECTED_TOTAL = 147
 ENGLISH_NAMES = {
     row["id"]: row["name"]
     for rows in ROWS.values()
@@ -826,8 +858,8 @@ def main():
     if args.dump:
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
-    print("Kenya: 145 current officially named bodies under 5 existing "
-          "Alexandrian and Russian diocesan parents")
+    print("Kenya: %d current officially named bodies under 5 existing "
+          "Alexandrian and Russian diocesan parents" % EXPECTED_TOTAL)
     return 0
 
 

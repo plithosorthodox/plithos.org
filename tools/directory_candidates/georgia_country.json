@@ -30,11 +30,11 @@
     "ge-borjomi": 14,
     "ge-akhaltsikhe": 21,
     "ge-akhalkalaki": 7,
-    "ge-tsalka": 5,
+    "ge-tsalka": 6,
     "ge-sagarejo": 12,
     "ge-gurjaani": 24,
-    "ge-bodbe": 7,
-    "ge-khornabuji": 6,
+    "ge-bodbe": 9,
+    "ge-khornabuji": 8,
     "ge-nekresi": 22,
     "ge-alaverdi": 34,
     "ge-tianeti": 7,
@@ -6721,6 +6721,201 @@
           "https://www.archive.gov.ge/ge/news/gamofena-aqcia-istoriuli-tao-klardjeti",
           "https://karibche.ge/eklesia/tadzrebi-da-monastrebi/2944-man-is-adgili-airchia-sadac-dghes-yvelaze-metad-stcirdeba-qarthvels-ghvthis-sityva.html"
         ]
+      }
+    ]
+  },
+  "tsalka_tsintskaro_saint_thomas": {
+    "checked": "2026-12-16",
+    "scope": "Eastern Orthodox Tsalka district, Tsintskaro village on the western side of the reservoir",
+    "authority": [
+      "https://patriarchate.ge/sinodi/member/34",
+      "https://kaishevy.sanamer.ru/2026/05/06/%D0%B1%D0%B5%D0%B7-%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BD%D0%B5%D1%82-%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%B3%D0%BE/amp/"
+    ],
+    "covered": [
+      {
+        "id": "ge-tsalka-tsintskaro-saint-thomas",
+        "sources": [
+          "https://kaishevy.sanamer.ru/2026/05/06/%D0%B1%D0%B5%D0%B7-%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BD%D0%B5%D1%82-%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%B3%D0%BE/amp/",
+          "https://kaishevy.sanamer.ru/2025/07/31/%D1%8E%D0%B1%D0%B8%D0%BB%D0%B5%D0%B9-%D1%81%D0%B5%D0%BB%D0%B0/",
+          "https://www.heritagesites.ge/uploads/files/5b361d7cc595f.pdf#page=61"
+        ]
+      }
+    ],
+    "updated": [],
+    "notes": [
+      {
+        "subject": "Saint Thomas the Apostle Church",
+        "evidence": "The May 2026 account identifies Georgian Orthodox clergy serving the festal Divine Liturgy at the April 2026 patronal observance, and records the feast's recurring observance. The July 2025 community account describes the restored named church and the associated village cemetery. The national heritage register identifies the same church in Tsintskaro at item 1895. The land agency distinguishes the present village in Tsalka from the Tetritsqaro village already represented by separate directory records. No own public contact was verified.",
+        "sources": [
+          "https://kaishevy.sanamer.ru/2026/05/06/%D0%B1%D0%B5%D0%B7-%D0%B4%D1%83%D1%85%D0%BE%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BD%D0%B5%D1%82-%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%B3%D0%BE/amp/",
+          "https://kaishevy.sanamer.ru/2025/07/31/%D1%8E%D0%B1%D0%B8%D0%BB%D0%B5%D0%B9-%D1%81%D0%B5%D0%BB%D0%B0/",
+          "https://www.heritagesites.ge/uploads/files/5b361d7cc595f.pdf#page=61",
+          "https://land.gov.ge/Ge/Projects/Ongoing/1010",
+          "https://erekle.archive.gov.ge/places/118/tsintsyaro"
+        ]
+      },
+      {
+        "subject": "Tsalka Cathedral",
+        "evidence": "Regional visitor guide and two independent sources agree with the existing cathedral's location in the town centre and explicitly distinguish Saint George. The available maps and visitor sources do not expose a verified street address or visitor contact.",
+        "sources": [
+          "https://tsalkalag.ge/app/uploads/2020/05/GE_Turistuli_New-6.pdf#page=36",
+          "https://sobory.ru/article/?object=39269",
+          "https://madloba.info/en/tsalka/kuda-poiti/tserkov-bogomateri-v-tsalke/"
+        ]
+      }
+    ],
+    "hold": [
+      {
+        "subject": "Tsintskaro Theophany Chapel",
+        "reason": "The 2025 source records a private benefactor constructing the chapel in the area of the Saint Thomas church and cemetery. Independent recurring services or a distinct venue access path were not verified.",
+        "source": "https://kaishevy.sanamer.ru/2025/07/31/%D1%8E%D0%B1%D0%B8%D0%BB%D0%B5%D0%B9-%D1%81%D0%B5%D0%BB%D0%B0/"
+      },
+      {
+        "subject": "Tsalka district Saint Stephen and Prophet Elijah chapels",
+        "reason": "Present-day worship map confirms Saint Stephen in Tbeti. The 1997 historical report confirms a Prophet Elijah chapel was consecrated in Tsintskaro, distinct from Saint Thomas. No recent canonical ministry or schedule has been confirmed for either.",
+        "sources": [
+          "https://mapcarta.com/N11078568130",
+          "https://dspace.nplg.gov.ge/bitstream/1234/552253/1/Svobodnaia_Gruzia_1997_N166.pdf#page=4"
+        ]
+      },
+      {
+        "subject": "Nativity Theotokos church on Lisioni campus",
+        "reason": "Current documentary confirms the 2024 consecration by Tsalka bishop. It is attached to the already listed Lisi Dormition monastery complex in another eparchy. No duplicate site or parent change proposed.",
+        "sources": [
+          "https://www.youtube.com/watch?v=BgA3aNs8Bao",
+          "https://primetime.ge/news/sazogadoeb/ver-vijereb-rom-es-shevdzelit-mtskhetashi-soso-pavliashvilis-dafinansebit-agebuli-tadzari-akurtkhes"
+        ]
+      }
+    ]
+  },
+  "bodbe_sighnaghi_tsnori": {
+    "checked": "2026-12-16",
+    "scope": "Bodbe eparchy, Sighnaghi municipality, Tsnori and Sighnaghi proper",
+    "authority": "https://mematiane.ge/eparchy.php?id=156",
+    "covered": [
+      {
+        "id": "ge-bodbe-tsnori-saint-ilia-the-righteous",
+        "sources": [
+          "https://mematiane.ge/docs/1752569334687615f68e11b.pdf#page=24",
+          "https://mematiane.ge/subproduct-details.php?id=20282",
+          "https://democracyresearch.org/files/363PRE-ELECTION%20CAMPAIGN%20OF%20FAR-RIGHT%20POLITICAL%20GROUPS%20IN%20THE%202024%20PARLIAMENTARY%20ELECTIONS.pdf#page=9"
+        ]
+      },
+      {
+        "id": "ge-bodbe-sighnaghi-saint-stephen",
+        "sources": [
+          "https://safetrip.ge/ge/attractions/sighnaghi/st-stephens-church",
+          "https://russo-travel.ru/info/signakhi-gorod-lyubvi/",
+          "https://palomnichestvo.de/travel/2204-29042026-palomnicheskaya-poezdka-v-gruziyu"
+        ]
+      }
+    ],
+    "updated": [],
+    "notes": [
+      {
+        "subject": "Tsnori Saint Ilia the Righteous",
+        "evidence": "The Patriarchal bulletin records Bishop Jacob's consecration of the named church in Tsnori. A 2025 diocesan clergy entry names its rector. An independent September 2024 public-place report identifies the worship site in the town. No verified public street line, service times or direct role contact was found.",
+        "sources": [
+          "https://mematiane.ge/docs/1752569334687615f68e11b.pdf#page=24",
+          "https://mematiane.ge/subproduct-details.php?id=20282",
+          "https://democracyresearch.org/files/363PRE-ELECTION%20CAMPAIGN%20OF%20FAR-RIGHT%20POLITICAL%20GROUPS%20IN%20THE%202024%20PARLIAMENTARY%20ELECTIONS.pdf#page=9"
+        ]
+      },
+      {
+        "subject": "Sighnaghi Saint Stephen the Protomartyr",
+        "evidence": "Two current, independent Georgian and Russian public visitor references identify the same active church in the King's historic tower and Chavchavadze Street. The German Diocese's Orthodox pilgrimage itinerary for April 2026 includes it alongside the separate city Saint George Church. This is the Protomartyr's city church, separate from Saint Stephen Monastery at Khirsa in Tibaani. No independently verified schedule or direct role contact.",
+        "sources": [
+          "https://safetrip.ge/ge/attractions/sighnaghi/st-stephens-church",
+          "https://russo-travel.ru/info/signakhi-gorod-lyubvi/",
+          "https://palomnichestvo.de/travel/2204-29042026-palomnicheskaya-poezdka-v-gruziyu"
+        ]
+      }
+    ],
+    "hold": [
+      {
+        "subject": "Nukriani Saint George churches",
+        "reason": "The local village reference discusses two separate Saint George buildings and reports neither operational at that time, although visitors go to pray on feast days. Further evidence required for active services in a specific building.",
+        "source": "https://nukrianivillage.blogspot.com/p/blog-page_5316.html"
+      },
+      {
+        "subject": "Mashnaari Holy Trinity",
+        "reason": "The church rector reported a restored church and Saturday services in 2007. An independent source locating and dating current worship was not found.",
+        "sources": [
+          "https://www.karibche.ge/skhvadaskhva/chemi-sofeli/2553-qiziyi.html",
+          "https://mematiane.ge/church.php?id=130"
+        ]
+      },
+      {
+        "subject": "Vakiri Saint John the Baptist",
+        "reason": "National register and current visitor location identify the building, and an older jurisdictional roster called it active. Current worship or parish role verification is pending.",
+        "sources": [
+          "https://georgiantravelguide.com/ka/vakiris-ioane-natlismtsemlis-eklesia",
+          "https://ricolor.org/europe/gruziya/mp/8/"
+        ]
+      }
+    ]
+  },
+  "khornabuji_zemo_machkhaani_mirzaani": {
+    "checked": "2026-12-16",
+    "scope": "Khornabuji and Hereti eparchy, Zemo Machkhaani and Mirzaani worship venues in Dedoplistsqaro municipality",
+    "authority": "https://mematiane.ge/eparchy.php?id=158",
+    "covered": [
+      {
+        "id": "ge-khornabuji-zemo-machkhaani-saint-george",
+        "sources": [
+          "https://mematiane.ge/subproduct-details.php?id=19821",
+          "https://dedoflistskaro.blogspot.com/p/blog-page_3837.html",
+          "https://heritagesites.ge/uploads/files/680a4ff29f797.pdf#page=42"
+        ]
+      },
+      {
+        "id": "ge-khornabuji-mirzaani-kviratskhoveli",
+        "sources": [
+          "https://mematiane.ge/subproduct-details.php?id=19821",
+          "https://dedoflistskaro.blogspot.com/p/blog-page_3837.html",
+          "https://mapcarta.com/W863859222"
+        ]
+      }
+    ],
+    "updated": [],
+    "notes": [
+      {
+        "subject": "Zemo Machkhaani Saint George",
+        "evidence": "The national heritage registry item 1465 identifies the church at the village cemetery. The village description separates Saint George from the formerly restored Armationi, All-Holy Theotokos, and Archangels churches, and identifies Saint George as the active parish. The named priest's 2025 profile explicitly confirms serving in both Machkhaani and Mirzaani and cites his appointment to this church. The Orthodox map and separately surveyed village profile agree on the physical structure.",
+        "sources": [
+          "https://mematiane.ge/subproduct-details.php?id=19821",
+          "https://dedoflistskaro.blogspot.com/p/blog-page_3837.html",
+          "https://heritagesites.ge/uploads/files/680a4ff29f797.pdf#page=42",
+          "https://locvani.ge/tadzrebi/zemo_machkhaani_st_george_church",
+          "https://explore-georgia.ge/ka/kakheti/dedoflistsyaros-municipaliteti/zemo-machkhaani"
+        ]
+      },
+      {
+        "subject": "Mirzaani Kviratskhoveli",
+        "evidence": "The district village profile names Father Giorgi Jinashvili as serving the active Kviratskhoveli church, explicitly distinguished from the nearby Saint Joseph, Kavta and All-Holy Theotokos venues. His 2025 profile still names ministry in Mirzaani. The public mapping places this Orthodox church northwest of Mirzaani public school. The historical parish material uses Saint Thomas, and the current map uses Kviratskhoveli. No second Saint Thomas entry proposed.",
+        "sources": [
+          "https://mematiane.ge/subproduct-details.php?id=19821",
+          "https://dedoflistskaro.blogspot.com/p/blog-page_3837.html",
+          "https://mapcarta.com/W863859222",
+          "https://mematiane.ge/church.php?id=138"
+        ]
+      }
+    ],
+    "hold": [
+      {
+        "subject": "Arboshiki Saints Cyricus and Julitta",
+        "reason": "The Patriarchal bulletin and district directory name the same appointed rector and identify worship, and the heritage register and current map agree on the named church at the cemetery. No newer explicit role or service source since the older appointment was located. Continue checking without inferring an ongoing clergy appointment.",
+        "sources": [
+          "https://dedoflistskaro.blogspot.com/p/blog-page_3837.html",
+          "https://heritagesites.ge/uploads/files/680a4ff29f797.pdf#page=42",
+          "https://mapcarta.com/ka/W863857005",
+          "https://mematiane.ge/docs/175344838268837fbe7d406.pdf#page=76"
+        ]
+      },
+      {
+        "subject": "Direct contacts",
+        "reason": "No institution website, role phone or role email verified during the individual and locational checks. A similarly named agricultural listing has no evidence it functions as a church contact.",
+        "source": "https://1tv.ge/news_tag/dekanozi-giorgi-jinashvili/"
       }
     ]
   }

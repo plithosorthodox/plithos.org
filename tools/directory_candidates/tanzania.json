@@ -5,13 +5,13 @@
   "method": "Current official patriarchal, diocesan, and parish records were reconciled body by body. Search engines, maps, missionary organizations, and general directories were used only for discovery. Parallel Alexandrian and Moscow structures are preserved without adjudication. Aggregate-only, unnamed, historical-only, affiliation-unclear, and unreconciled identities remain unpublished.",
   "published_summary": {
     "existing_alexandrian_parents": 3,
-    "alexandrian_subordinate_bodies": 27,
+    "alexandrian_subordinate_bodies": 28,
     "ru-south-africa": 19,
     "russian_named_deaneries": 2,
     "russian_named_parishes": 17,
     "russian_roster_total_parishes": 31,
     "russian_aggregate_only_remainder": 14,
-    "new_subordinate_bodies": 46
+    "new_subordinate_bodies": 47
   },
   "candidates": [
     {
@@ -229,6 +229,15 @@
       "sources": [
         "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania",
         "https://ierapostolikistegi.gr/en/the-holy-metropolis-of-arusha-as-official-guest-at-school-graduation-ceremonies-in-tanzania-orthodox-priests-present-diplomas-to-students-in-the-iringa-region/"
+      ]
+    },
+    {
+      "name": "Saint Nectarios Orthodox Church in Isakalilo",
+      "result": "November 2026 Arusha feast reporting names two separate Saint Nectarios churches, in Isakalilo and Singida. A partner parish roster gives Isakalilo as the local spelling, and the Tanzania National Bureau of Statistics places that ward in Iringa Municipality. No venue-specific contact or specific street address was confirmed.",
+      "sources": [
+        "https://www.orthodoxianewsagency.gr/patriarxeia/patriarxio_aleksandrias/i-eorti-tou-agiou-nektariou-stin-iera-mitropoli-arousas/",
+        "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania",
+        "https://www.nbs.go.tz/uploads/statistics/documents/en-1763992196-11.2%20Iringa%20Municipal%20Council%20Population%20Projection%20Report%20_%202023-2050.pdf#page=4"
       ]
     }
   ],

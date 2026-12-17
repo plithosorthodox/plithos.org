@@ -5,15 +5,15 @@
   "method": "Current official Alexandrian and Russian Church records were reconciled body by body. Search engines, maps, missionary reports, and general directories were used only to discover possible bodies and coverage gaps. Both current canonical structures are recorded without deciding their competing territorial claims. Unnamed, aggregate-only, historical-only, and third-party-only bodies remain unpublished.",
   "published_summary": {
     "existing_alexandrian_parents": 4,
-    "ax-nairobi": 1,
-    "ax-kisumu": 0,
+    "ax-nairobi": 2,
+    "ax-kisumu": 1,
     "ax-nieri": 0,
     "ax-eldoret": 64,
-    "alexandrian_worship_bodies": 64,
+    "alexandrian_worship_bodies": 66,
     "ru-south-africa": 80,
     "russian_roster_total": 136,
     "russian_aggregate_only_remainder": 56,
-    "new_subordinate_bodies": 145,
+    "new_subordinate_bodies": 147,
     "alexandrian_deaneries": 1
   },
   "candidates": [
@@ -23,7 +23,7 @@
       "country": "KE",
       "name": "Forty-two current Kisumu and Western Kenya parishes",
       "status": "hold until a competent current Church source publishes the body-level roster",
-      "reason": "A March 2026 report based on the current bishop's account gives an aggregate of 42 parishes and 31 priests, but names no parish. The diocese website still printed by the Patriarchate no longer resolves. The Dormition of the Theotokos church in Kisumu and the Panagia Tricherousa monastery appear in official 2020 patriarchal reporting, but no accessible current diocesan roster confirms their present identity or full details. Neither the count nor the older names are expanded into guessed rows.",
+      "reason": "A March 2026 report based on the current bishop's account gives 42 parishes and 31 priests without naming them. Saint Andrew in Gimengwa is independently documented by patriarchal and episcopal sources and the 2025 enthronement. The Dormition church in Kisumu and Panagia Tricherousa Monastery still need exact current venue review. The old diocesan website no longer resolves.",
       "sources": [
         "https://www.patriarchateofalexandria.com/archdioceses/holy-diocese-of-kisumu-and-western-kenya/?lang=en",
         "https://orthodoxmission.org.gr/2026/03/i-foni-tis-orthodoxias-from-western-kenya/",
@@ -198,6 +198,15 @@
         "https://eldometropolis.org/archdiocese-to-host-students-retreat-2026/",
         "https://ampelonas-trygetes.blogspot.com/2023/09/?m=0",
         "https://www.iebc.or.ke/uploads/resources/e7qk2EzbkX.pdf#page=134"
+      ]
+    },
+    {
+      "name": "Two named Alexandrian worship sites in Gimengwa and Dagoretti Corner",
+      "result": "The Patriarchate and first diocesan bishop identify Saint Andrew in Gimengwa, the site of the 2025 enthronement. The present bishop's December 2026 account identifies Saints Nektarios and Irene in Dagoretti Corner as his former Nairobi parish. No venue-specific contact was verified for either church.",
+      "sources": [
+        "https://www.patriarchateofalexandria.com/o-patriarchis-alexandreias-enthronise-ton-neon-eparchioycho-episkopo-kisoymoy-kai-dytikis-kenyas/",
+        "https://www.youtube.com/watch?v=STC-pL2CQ9A",
+        "https://orthodoxmission.org.gr/2026/12/i-orthodoxia-in-western-kenya/"
       ]
     }
   ],

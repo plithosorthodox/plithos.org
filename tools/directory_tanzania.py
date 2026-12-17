@@ -242,6 +242,24 @@ ROWS = {
             "dedication": "Saint Nektarios"
         },
         {
+            "id": "tz-ax-isakalilo-saint-nectarios",
+            "parent": "ax-arusha",
+            "kind": "parish",
+            "rank": "Parish",
+            "name": "Saint Nectarios Orthodox Church",
+            "local": "Ιερός Ναός Αγίου Νεκταρίου Ισακαλίλο",
+            "seat": "Isakalilo, Iringa",
+            "address": ["Isakalilo", "Iringa, Tanzania"],
+            "country": "TZ",
+            "checked": FOLLOWUP_CHECKED,
+            "sources": [
+                "https://www.orthodoxianewsagency.gr/patriarxeia/"
+                "patriarxio_aleksandrias/"
+                "i-eorti-tou-agiou-nektariou-stin-iera-mitropoli-arousas/",
+                "https://ajutorpentrutanzania.ro/cum-este-biserica-ortodoxa-din-tanzania",
+            ],
+        },
+        {
             "id": "tz-ax-matalawe-holy-apostles-peter-paul",
             "parent": "ax-arusha",
             "name": "Parish of the Holy Apostles Peter and Paul in Matalawe",
@@ -716,9 +734,9 @@ ROWS = {
     ],
 }
 
-EXPECTED = {"ax-irinopolis": 1, "ax-arusha": 24, "ax-bukoba": 2,
+EXPECTED = {"ax-irinopolis": 1, "ax-arusha": 25, "ax-bukoba": 2,
             "ru-south-africa": 19}
-EXPECTED_TOTAL = 46
+EXPECTED_TOTAL = 47
 EXPECTED_RUSSIAN_DEANERIES = 2
 EXPECTED_RUSSIAN_PARISHES = 17
 EXPECTED_RUSSIAN_ROSTER_PARISHES = 31
@@ -879,8 +897,8 @@ def main():
         print(json.dumps(payloads, ensure_ascii=False, indent=2,
                          sort_keys=True))
     else:
-        print("Tanzania: 46 current officially named subordinate bodies "
-              "across 4 existing parent branches")
+        print("Tanzania: %d current officially named subordinate bodies "
+              "across 4 existing parent branches" % EXPECTED_TOTAL)
     return 0
 
 
